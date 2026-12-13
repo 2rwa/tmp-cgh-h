@@ -28,7 +28,8 @@ static inline uint syncCat(uint index){
 }
 static inline void emitWord(THR Output &out, Word w, THR uint &pos, THR int &level){
  for(int i=int(w.n)-1;i>=0;i--){if((w.bits>>uint(i))&1u)level=-level;
- if(level>0)out.mask[pos>>5]|=1u<<(pos&31u);out.sum+=level;pos++;}
+ if(level>0){out.mask[pos>>5]|=1u<<(pos&31u);}
+ out.sum+=level;pos++;}
 }
 static inline Output encodeNative(Input p, DEV const Word *table){
  Output out={};
