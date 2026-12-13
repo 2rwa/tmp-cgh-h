@@ -20,12 +20,14 @@ int main(int argc,char**argv){try{
  std::string mode=argv[1];
  if(mode=="init"){need(argc==3,"init args");HostImage image(argv[2],TOTAL_HOST,true);uint seed=0x83af1d29;for(uint64_t i=0;i<TOTAL_HOST;i+=4){rng(seed);std::memcpy(image.data()+i,&seed,4);}image.flush();std::cout<<"HOST_INIT "<<TOTAL_HOST<<std::endl;return 0;}
  if(mode=="apply"){need(argc==4,"apply args");HostImage image(argv[2],TOTAL_HOST,false);auto edits=load<Edit>(argv[3]);for(auto e:edits)need(e.offset<TOTAL_HOST&&e.before<256&&e.after<256&&image.data()[e.offset]==e.before,"patch precondition");for(auto e:edits)image.data()[e.offset]=Byte(e.after);image.flush();std::cout<<"PATCH_APPLIED "<<edits.size()<<std::endl;return 0;}
- bool plan=mode=="plan";need((plan&&argc==3)||(mode=="library"&&argc==6),"plan/library args");std::string root=argv[2],out=plan?"":argv[4];if(!plan){need(std::stoul(argv[5])==4,"four options per row");std::filesystem::create_directories(out);}
+ bool plan=mode=="plan";bool custom=plan?argc==5:argc==9;need((plan&&(argc==3||custom))||(mode=="library"&&(argc==6||custom)),"plan/library args");std::string root=argv[2],out=plan?"":argv[4];if(!plan){need(std::stoul(argv[5])==4,"four options per row");std::filesystem::create_directories(out);}
  auto intervals=load<Interval>(root+"/fixture/intervals.bin");
  std::vector<uint64_t> offsets(intervals.size()+1);for(size_t i=0;i<intervals.size();i++){need(intervals[i].first<=intervals[i].last&&(!i||intervals[i-1].last<intervals[i].first),"intervals");offsets[i+1]=offsets[i]+intervals[i].last-intervals[i].first+1;}
  // 56 consecutive physical passages near packet 0, four tangential frames each.
- const MT4 geo;const double targetX=-.9356435643564357,targetY=-.3465346534653465;constexpr uint R=56,C=4;
- size_t best=0;double err=1e9;for(size_t i=0;i<intervals.size();i++){auto r=intervals[i];if(r.last-r.first<30000)continue;int j=-1;auto p=geo.point((r.first+r.last)/2,j);if(std::abs(p[0]-targetX)<err){err=std::abs(p[0]-targetX);best=i;}}
+ const MT4 geo;const double targetX=custom?std::stod(argv[plan?3:6]):-0.9356435643564357,targetY=custom?std::stod(argv[plan?4:7]):-0.3465346534653465;need(std::isfinite(targetX)&&std::isfinite(targetY)&&std::abs(targetX)<2&&std::abs(targetY)<1.5,"target outside supported interior");constexpr uint R=56,C=4;
+ auto atY=[&](Interval r){uint64_t lo=r.first,hi=r.last;while(lo<hi){uint64_t mid=(lo+hi)/2;int j=-1;if(geo.point(mid,j)[1]<targetY)lo=mid+1;else hi=mid;}return lo;};
+ size_t best=0;double err=1e9;for(size_t i=0;i<intervals.size();i++){auto r=intervals[i];if(r.last-r.first<30000)continue;int j=-1;if(custom){auto a=geo.point(r.first,j),b=geo.point(r.last,j);if(a[1]>targetY||b[1]<targetY)continue;}auto p=geo.point(custom?atY(r):(r.first+r.last)/2,j);if(std::abs(p[0]-targetX)<err){err=std::abs(p[0]-targetX);best=i;}}
+ need(err<.01,"no nearby central track");
  need(best>=27&&best+29<intervals.size(),"neighbor");DvdRecording dvd;
  auto visible=[&](uint b){uint64_t a=uint64_t(b)*BLOCK_T,z=a+BLOCK_T-1;auto it=std::lower_bound(intervals.begin(),intervals.end(),a,[](Interval r,uint64_t x){return r.last<x;});return it!=intervals.end()&&it->first<=z;};
  struct Row{size_t interval;uint frame,dark;double x,y;std::array<uint,C> chosen;};
@@ -49,6 +51,7 @@ int main(int argc,char**argv){try{
   lastDark=dark;rows.push_back({ix,f,dark,p[0],p[1],chosen});
   std::cout<<"LIB_ROW {\"row\":"<<row<<",\"interval\":"<<ix<<",\"frame\":"<<f<<",\"dark\":"<<dark<<",\"x\":"<<p[0]<<",\"y\":"<<p[1]<<"}"<<std::endl;
  }
+ std::cout<<std::setprecision(17)<<"LIB_CENTER {\"targetX\":"<<targetX<<",\"targetY\":"<<targetY<<",\"centerInterval\":"<<best<<",\"errorMm\":"<<err<<"}"<<std::endl;
  std::cout<<"LIB_PLAN_PASS options="<<R*C<<" moved="<<moved<<" maxShift="<<maxShift<<std::endl;
  if(plan)return 0;
  HostImage image(argv[3],TOTAL_HOST,false);auto table=load<Word>(root+"/fixture/table.bin");auto cp=load<State>(root+"/checkpoints.bin");auto wave=load<Byte>(root+"/aperture-wave.bin");need(cp.size()==TOTAL_BLOCKS+1,"checkpoints");need(wave.size()==(offsets.back()+7)/8,"wave size");
@@ -62,7 +65,7 @@ int main(int argc,char**argv){try{
    if(vis&&ds)for(size_t j=ix;j<intervals.size()&&intervals[j].first<=hi;j++)for(uint64_t c=std::max(lo,intervals[j].first);c<=std::min(hi,intervals[j].last);c++){uint i=uint(c-lo),v=(z.mask[i>>5]>>(i&31))&1;uint64_t at=offsets[j]+c-intervals[j].first;int diff=int(v)-int((wave[at>>3]>>(at&7))&1);if(diff)ds->push_back({c,diff,0});}
   }return p;
  };
- uint seed=0x3bd712a9;uint total=0;uint64_t cells=0;uint controls=0;
+ uint seed=0x3bd712a9;if(custom){auto v=std::stoull(argv[8]);need(v>0&&v<=0xffffffffull,"invalid random seed");seed=uint(v);}uint total=0;uint64_t cells=0;uint controls=0;
  for(uint row=0;row<R;row++){auto r=rows[row];std::vector<uint64_t> used;
   for(uint option=0;option<C;option++){uint f=r.chosen[option],block=f/FRAMES;
    auto payload=payloadFor(f);need(!payload.empty(),"planned payload frame");
