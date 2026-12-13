@@ -20,3 +20,6 @@ P02 1000 legal edits: 518 full state matches in 0–1 frames after last changed 
 
 ## P06 Native Metal optical regression/cache comparison
 All four configurations passed on M1, run 49123637206. 4×65536 Q at K=12 reproduced old joint loss .2663541559963011 exactly at Float64 reference; encode 53.076ms, field 112.207ms, joint 13.260ms GPU. Cache/direct score arrays exactly equal for matched 4096 proposals in all four configs. Repeated scoring is 101–181x faster with cache, excluding creation. Cache construction break-even approximately 11.48 batches (K12, 65536 candidates/row) or 0.96–1.01 batches (K32/64/256, 4096/row) in this fixture. Legal-host candidate reuse and full retinal objective require separate benchmark. Candidate field cache should be local/versioned and selected by expected reuse rather than permanently zero or full-position LUT. See p06-native-m1.json and p06-protocol.md.
+
+## P07-A full-disc baseline (M1)
+Run 49124103002 succeeded. All 59,745,088 frames / 143,618 ECC blocks, 252,569,697 illuminated cells, 126,284,995 ones. 82.176s encode, 89.344s including mmap initialization. Full host image resident according to mincore; footprint reported separately. Raw host and wave retained on mmini; see p07-baseline-m1.json including hashes. Not ISO9660 or a burned disc.

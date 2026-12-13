@@ -1,0 +1,33 @@
+{
+  "sourceCommit": "ec08295f4ddf81868891ef82d5fb3a564031ecc2",
+  "runnerCommit": "0e030a86b90be7fc18cb33f961cac20c0e1b44e2",
+  "runId": 49124103002,
+  "jobId": 151111807754,
+  "runner": "mmini",
+  "device": "Apple M1",
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p07-baseline-49124103002-1",
+  "hostBytes": 4706074624,
+  "blocks": 143618,
+  "frames": 59745088,
+  "capturedCells": 252569697,
+  "ones": 126284995,
+  "checkpointBytes": 2297904,
+  "waveBytes": 31571213,
+  "residentBytes": 4706074624,
+  "physFootprint": 11538152,
+  "encodeSeconds": 82.17608775,
+  "totalSeconds": 89.344081875,
+  "exit": [
+    1,
+    0,
+    -1,
+    59745088
+  ],
+  "sha256": {
+    "current.iso": "a3b6d4929f69c9cbb13dd3d56ba3f46746f0a5b24aaab86407d53b1d643f5068",
+    "checkpoints.bin": "0b534ba3d3cdcdee1b0679fff8371c1c4c16f8e0faea3744bf4af0b54e49e918",
+    "aperture-wave.bin": "2f494c5511f9ac07a79244341265526181d548f907a5af4ebd8998612bd59c9c",
+    "fixture/intervals.bin": "35c8c6e60a931ae35051515ff5f6896614aff63fe34307c215d566e82af626e2"
+  },
+  "caveat": "Deterministic raw host image, not ISO9660 filesystem. Complete model-derived EDC/ECC/EFMPlus from disc frame zero; not burned. mmap mincore and phys footprint overlap/differ and must not be summed."
+}
