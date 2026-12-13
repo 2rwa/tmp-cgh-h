@@ -1,0 +1,71 @@
+{
+  "model": "two adjacent MT4 frame intervals; 256 repeated-byte candidates per frame, exhaustive coherent pair objective, fixed provisional entrance states; no ECC/continuity",
+  "frames": [
+    {
+      "row": 0,
+      "turn": -1258,
+      "centerChannel": 30133419671,
+      "frameIndex": 20250954,
+      "start": 30133419552,
+      "end": 30133421039,
+      "block": 48680,
+      "entrance": {
+        "st": 1,
+        "d": 0,
+        "l": 1,
+        "index": 20250954
+      },
+      "firstXY": [
+        -0.9358145313567123,
+        -0.36242054797081963
+      ],
+      "lastXY": [
+        -0.9344778978440254,
+        -0.16420937502762636
+      ],
+      "targetOneCells": 134
+    },
+    {
+      "row": 1,
+      "turn": -1257,
+      "centerChannel": 30135261086,
+      "frameIndex": 20252191,
+      "start": 30135260208,
+      "end": 30135261695,
+      "block": 48683,
+      "entrance": {
+        "st": 3,
+        "d": 25,
+        "l": -1,
+        "index": 20252191
+      },
+      "firstXY": [
+        -0.9361423085636265,
+        -0.4636279434219063
+      ],
+      "lastXY": [
+        -0.9342921758464635,
+        -0.2654197723986589
+      ],
+      "targetOneCells": 183
+    }
+  ],
+  "pupilSamples": 12,
+  "combinations": 65536,
+  "independent": {
+    "q": [
+      "38",
+      "4d"
+    ],
+    "loss": 0.805156147040185
+  },
+  "joint": {
+    "q": [
+      "3b",
+      "1e"
+    ],
+    "loss": 0.7146153308447235
+  },
+  "relativeImprovement": 0.11245125126138134,
+  "targetFieldNorm": 0.0002703501757012625
+}

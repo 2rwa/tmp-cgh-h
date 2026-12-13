@@ -1,0 +1,1 @@
+import {readFileSync} from 'node:fs';import {buildFixture} from './st01c-pair.mjs';const m=JSON.parse(readFileSync(process.argv[2]??'results/st01a/metrics.json','utf8'));console.log(JSON.stringify(buildFixture(m).metrics,null,2));

@@ -1,0 +1,5 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>MT4 two-track WebGPU verification</title><pre id="status">script-start</pre><script type="module">
+import {buildFixture,evaluateGPU} from './st01c-pair.mjs';
+const el=document.getElementById('status');
+try{el.textContent='fixture';const m=await (await fetch('../../results/st01a/metrics.json')).json(),f=buildFixture(m);el.textContent='gpu-evaluate';const g=await evaluateGPU(f);el.textContent=JSON.stringify({cpu:f.metrics,gpu:g},null,2);document.documentElement.dataset.status=g.ok?'ok':'failed'}catch(e){el.textContent=String(e.stack||e);document.documentElement.dataset.status='failed'}
+</script></html>
