@@ -1,0 +1,2 @@
+#include "fixture.hpp"
+int main(int argc,char**argv){try{if(argc!=2)throw std::runtime_error("usage: cpu-check fixture");Fixture f(argv[1]);std::vector<Output> out(f.in.size());auto t=std::chrono::steady_clock::now();for(size_t i=0;i<f.in.size();i++)out[i]=encodeNative(f.in[i],f.table.data());double ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-t).count();compare(f,out.data());std::cout<<"NATIVE_CPU_PASS cases="<<f.in.size()<<" ms="<<ms<<"\n";return 0;}catch(const std::exception&e){std::cerr<<e.what()<<"\n";return 1;}}
