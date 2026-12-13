@@ -1,0 +1,584 @@
+{
+  "runId": 49120148705,
+  "jobId": 151099367681,
+  "runner": "mmini",
+  "sourceCommit": "1535ce0eefbc7280a5e33d7954dd91014bd5a2bd",
+  "experiment": "P02 legal host single-byte XOR edit / CPU exact oracle",
+  "caveat": "Local synthetic entry two blocks before target; exact chronological local prefix, not whole disc prefix. Mixed initial payload types. No optical score; observed Ldiff/Lspan are lower bounds for censored trials. Complete-only sync quantiles exclude censored; report censor count separately.",
+  "seedConfigs": [
+    {
+      "group": 0,
+      "mode": "zero",
+      "turn": -100,
+      "open": [
+        32289207447,
+        32289244980
+      ],
+      "nextOpen": [
+        32291089390,
+        32291126923
+      ],
+      "block": 52162,
+      "baseBlock": 52160,
+      "blocks": 16,
+      "dataSeed": 436793811,
+      "editSeed": 1914300331,
+      "entrance": {
+        "st": 3,
+        "d": -4,
+        "l": 1,
+        "index": 21699392
+      },
+      "nextEntryFrameAbsolute": 21701000
+    },
+    {
+      "group": 1,
+      "mode": "random",
+      "turn": -1,
+      "open": [
+        32475689728,
+        32475727261
+      ],
+      "nextOpen": [
+        32477575137,
+        32477612670
+      ],
+      "block": 52464,
+      "baseBlock": 52462,
+      "blocks": 16,
+      "dataSeed": 3091229580,
+      "editSeed": 3745866144,
+      "entrance": {
+        "st": 1,
+        "d": 2,
+        "l": 1,
+        "index": 21825024
+      },
+      "nextEntryFrameAbsolute": 21826327
+    },
+    {
+      "group": 2,
+      "mode": "random",
+      "turn": 0,
+      "open": [
+        32477575137,
+        32477612670
+      ],
+      "nextOpen": [
+        32479460583,
+        32479498115
+      ],
+      "block": 52467,
+      "baseBlock": 52465,
+      "blocks": 16,
+      "dataSeed": 1450698053,
+      "editSeed": 1282464661,
+      "entrance": {
+        "st": 2,
+        "d": -4,
+        "l": 1,
+        "index": 21826272
+      },
+      "nextEntryFrameAbsolute": 21827594
+    },
+    {
+      "group": 3,
+      "mode": "alternating",
+      "turn": 100,
+      "open": [
+        32666292836,
+        32666330368
+      ],
+      "nextOpen": [
+        32668181781,
+        32668219314
+      ],
+      "block": 52772,
+      "baseBlock": 52770,
+      "blocks": 16,
+      "dataSeed": 4105133822,
+      "editSeed": 3114030474,
+      "entrance": {
+        "st": 2,
+        "d": -4,
+        "l": 1,
+        "index": 21953152
+      },
+      "nextEntryFrameAbsolute": 21954423
+    }
+  ],
+  "trials": 1000,
+  "suffixCapFrames": 4096,
+  "all": {
+    "trials": 1000,
+    "changedBytes": {
+      "n": 1000,
+      "min": 221,
+      "p50": 264,
+      "p95": 265,
+      "max": 265,
+      "mean": 262.357
+    },
+    "changedFrames": {
+      "n": 1000,
+      "min": 17,
+      "p50": 34,
+      "p95": 35,
+      "max": 35,
+      "mean": 26.789
+    },
+    "recordingSpanFrames": {
+      "n": 1000,
+      "min": 391,
+      "p50": 392,
+      "p95": 398,
+      "max": 415,
+      "mean": 392.316
+    },
+    "processedFrames": {
+      "n": 1000,
+      "min": 391,
+      "p50": 404,
+      "p95": 4488,
+      "max": 4511,
+      "mean": 2367.082
+    },
+    "LdiffObserved": {
+      "n": 1000,
+      "min": 81930,
+      "p50": 419186,
+      "p95": 6473440,
+      "max": 6592754,
+      "mean": 3227589.898
+    },
+    "LspanObserved": {
+      "n": 1000,
+      "min": 580538,
+      "p50": 600390,
+      "p95": 6677993,
+      "max": 6711452,
+      "mean": 3520994.233
+    },
+    "LsyncCompleteOnly": {
+      "n": 518,
+      "min": 0,
+      "p50": 1,
+      "p95": 1,
+      "max": 1,
+      "mean": 0.9536679536679536
+    },
+    "censored": 482,
+    "mirrorAfterLast": 482,
+    "endMirror": 482,
+    "moreThan1267": 482,
+    "nextEntryDifferent": 0,
+    "nextEntryMirror": 482,
+    "nextEntryUnknown": 0,
+    "nextOpeningChanged": 482,
+    "nextOpeningUnknown": 0,
+    "eccMs": {
+      "n": 1000,
+      "min": 15.258249999998952,
+      "p50": 16.45049999999901,
+      "p95": 17.485916999999972,
+      "max": 21.481667000000016,
+      "mean": 16.501110462000028
+    },
+    "replayMs": {
+      "n": 1000,
+      "min": 7.2369590000016615,
+      "p50": 7.920708000000559,
+      "p95": 90.9010000000053,
+      "max": 103.13641699999994,
+      "mean": 47.537656966999954
+    },
+    "totalMs": {
+      "n": 1000,
+      "min": 22.702166000002762,
+      "p50": 25.191999999999098,
+      "p95": 107.86070800000016,
+      "max": 124.67462499999999,
+      "mean": 64.03979991800003
+    }
+  },
+  "byGroup": [
+    {
+      "group": 0,
+      "mode": "zero",
+      "trials": 250,
+      "changedBytes": {
+        "n": 250,
+        "min": 221,
+        "p50": 264,
+        "p95": 265,
+        "max": 265,
+        "mean": 262.44
+      },
+      "changedFrames": {
+        "n": 250,
+        "min": 17,
+        "p50": 34,
+        "p95": 35,
+        "max": 35,
+        "mean": 27.104
+      },
+      "recordingSpanFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 392,
+        "p95": 400,
+        "max": 412,
+        "mean": 392.524
+      },
+      "processedFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 396,
+        "p95": 4488,
+        "max": 4504,
+        "mean": 2244.44
+      },
+      "LdiffObserved": {
+        "n": 250,
+        "min": 132564,
+        "p50": 382594,
+        "p95": 6473372,
+        "max": 6532644,
+        "mean": 3046316.24
+      },
+      "LspanObserved": {
+        "n": 250,
+        "min": 580589,
+        "p50": 587112,
+        "p95": 6678013,
+        "max": 6701647,
+        "mean": 3338610.824
+      },
+      "LsyncCompleteOnly": {
+        "n": 137,
+        "min": 0,
+        "p50": 1,
+        "p95": 1,
+        "max": 1,
+        "mean": 0.9562043795620438
+      },
+      "censored": 113,
+      "mirrorAfterLast": 113,
+      "endMirror": 113,
+      "moreThan1267": 113,
+      "nextEntryDifferent": 0,
+      "nextEntryMirror": 113,
+      "nextEntryUnknown": 0,
+      "nextOpeningChanged": 113,
+      "nextOpeningUnknown": 0,
+      "eccMs": {
+        "n": 250,
+        "min": 15.343208000000232,
+        "p50": 16.445916000000125,
+        "p95": 17.516084000000774,
+        "max": 21.481667000000016,
+        "mean": 16.521897519999943
+      },
+      "replayMs": {
+        "n": 250,
+        "min": 7.406874999999673,
+        "p50": 7.786208999999872,
+        "p95": 90.81279100000029,
+        "max": 103.13641699999994,
+        "mean": 45.21541247600002
+      },
+      "totalMs": {
+        "n": 250,
+        "min": 23.054125000000113,
+        "p50": 25.12512500000048,
+        "p95": 107.82300000000032,
+        "max": 124.67462499999999,
+        "mean": 61.73843401599999
+      }
+    },
+    {
+      "group": 1,
+      "mode": "random",
+      "trials": 250,
+      "changedBytes": {
+        "n": 250,
+        "min": 221,
+        "p50": 264,
+        "p95": 265,
+        "max": 265,
+        "mean": 262.556
+      },
+      "changedFrames": {
+        "n": 250,
+        "min": 17,
+        "p50": 18,
+        "p95": 35,
+        "max": 35,
+        "mean": 26.136
+      },
+      "recordingSpanFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 392,
+        "p95": 397,
+        "max": 415,
+        "mean": 392.252
+      },
+      "processedFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 401,
+        "p95": 4488,
+        "max": 4505,
+        "mean": 2326.056
+      },
+      "LdiffObserved": {
+        "n": 250,
+        "min": 124330,
+        "p50": 425242,
+        "p95": 6460598,
+        "max": 6552892,
+        "mean": 3164395.096
+      },
+      "LspanObserved": {
+        "n": 250,
+        "min": 580656,
+        "p50": 594390,
+        "p95": 6677904,
+        "max": 6702282,
+        "mean": 3459877.148
+      },
+      "LsyncCompleteOnly": {
+        "n": 132,
+        "min": 0,
+        "p50": 1,
+        "p95": 1,
+        "max": 1,
+        "mean": 0.9318181818181818
+      },
+      "censored": 118,
+      "mirrorAfterLast": 118,
+      "endMirror": 118,
+      "moreThan1267": 118,
+      "nextEntryDifferent": 0,
+      "nextEntryMirror": 118,
+      "nextEntryUnknown": 0,
+      "nextOpeningChanged": 118,
+      "nextOpeningUnknown": 0,
+      "eccMs": {
+        "n": 250,
+        "min": 15.275666000001365,
+        "p50": 16.466457999998966,
+        "p95": 17.466208000001643,
+        "max": 17.8648749999993,
+        "mean": 16.497196968000033
+      },
+      "replayMs": {
+        "n": 250,
+        "min": 7.390749999998661,
+        "p50": 7.868291999999201,
+        "p95": 90.95791699999972,
+        "max": 99.26812500000051,
+        "mean": 46.917918196000024
+      },
+      "totalMs": {
+        "n": 250,
+        "min": 22.930583000001207,
+        "p50": 25.02574999999706,
+        "p95": 108.09000000000015,
+        "max": 116.37883300000067,
+        "mean": 63.41628613599999
+      }
+    },
+    {
+      "group": 2,
+      "mode": "random",
+      "trials": 250,
+      "changedBytes": {
+        "n": 250,
+        "min": 221,
+        "p50": 264,
+        "p95": 265,
+        "max": 265,
+        "mean": 262.38
+      },
+      "changedFrames": {
+        "n": 250,
+        "min": 17,
+        "p50": 35,
+        "p95": 35,
+        "max": 35,
+        "mean": 27.512
+      },
+      "recordingSpanFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 392,
+        "p95": 398,
+        "max": 415,
+        "mean": 392.34
+      },
+      "processedFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 415,
+        "p95": 4488,
+        "max": 4508,
+        "mean": 2424.428
+      },
+      "LdiffObserved": {
+        "n": 250,
+        "min": 81930,
+        "p50": 455008,
+        "p95": 6475730,
+        "max": 6592754,
+        "mean": 3311470.256
+      },
+      "LspanObserved": {
+        "n": 250,
+        "min": 580540,
+        "p50": 615374,
+        "p95": 6678076,
+        "max": 6706784,
+        "mean": 3606264.736
+      },
+      "LsyncCompleteOnly": {
+        "n": 126,
+        "min": 0,
+        "p50": 1,
+        "p95": 1,
+        "max": 1,
+        "mean": 0.9365079365079365
+      },
+      "censored": 124,
+      "mirrorAfterLast": 124,
+      "endMirror": 124,
+      "moreThan1267": 124,
+      "nextEntryDifferent": 0,
+      "nextEntryMirror": 124,
+      "nextEntryUnknown": 0,
+      "nextOpeningChanged": 124,
+      "nextOpeningUnknown": 0,
+      "eccMs": {
+        "n": 250,
+        "min": 15.258249999998952,
+        "p50": 16.484041999996407,
+        "p95": 17.50158299999748,
+        "max": 17.844583000005514,
+        "mean": 16.531164020000258
+      },
+      "replayMs": {
+        "n": 250,
+        "min": 7.4007500000006985,
+        "p50": 8.751541999998153,
+        "p95": 90.90295799999876,
+        "max": 98.42012499999691,
+        "mean": 48.76742917599977
+      },
+      "totalMs": {
+        "n": 250,
+        "min": 23.040541000002122,
+        "p50": 25.75325000000157,
+        "p95": 107.96708299999591,
+        "max": 115.66849999999613,
+        "mean": 65.2994421680002
+      }
+    },
+    {
+      "group": 3,
+      "mode": "alternating",
+      "trials": 250,
+      "changedBytes": {
+        "n": 250,
+        "min": 231,
+        "p50": 264,
+        "p95": 265,
+        "max": 265,
+        "mean": 262.052
+      },
+      "changedFrames": {
+        "n": 250,
+        "min": 17,
+        "p50": 18,
+        "p95": 35,
+        "max": 35,
+        "mean": 26.404
+      },
+      "recordingSpanFrames": {
+        "n": 250,
+        "min": 391,
+        "p50": 392,
+        "p95": 392,
+        "max": 415,
+        "mean": 392.148
+      },
+      "processedFrames": {
+        "n": 250,
+        "min": 392,
+        "p50": 4487,
+        "p95": 4488,
+        "max": 4511,
+        "mean": 2473.404
+      },
+      "LdiffObserved": {
+        "n": 250,
+        "min": 102030,
+        "p50": 6212710,
+        "p95": 6476300,
+        "max": 6556918,
+        "mean": 3388178
+      },
+      "LspanObserved": {
+        "n": 250,
+        "min": 580538,
+        "p50": 6675399,
+        "p95": 6677965,
+        "max": 6711452,
+        "mean": 3679224.224
+      },
+      "LsyncCompleteOnly": {
+        "n": 123,
+        "min": 0,
+        "p50": 1,
+        "p95": 1,
+        "max": 1,
+        "mean": 0.991869918699187
+      },
+      "censored": 127,
+      "mirrorAfterLast": 127,
+      "endMirror": 127,
+      "moreThan1267": 127,
+      "nextEntryDifferent": 0,
+      "nextEntryMirror": 127,
+      "nextEntryUnknown": 0,
+      "nextOpeningChanged": 127,
+      "nextOpeningUnknown": 0,
+      "eccMs": {
+        "n": 250,
+        "min": 15.280291000002762,
+        "p50": 16.40216700000019,
+        "p95": 17.42429099999572,
+        "max": 17.846416000000318,
+        "mean": 16.4541833399999
+      },
+      "replayMs": {
+        "n": 250,
+        "min": 7.2369590000016615,
+        "p50": 89.40779199999815,
+        "p95": 89.86808400000155,
+        "max": 97.47045800000342,
+        "mean": 49.249868019999965
+      },
+      "totalMs": {
+        "n": 250,
+        "min": 22.702166000002762,
+        "p50": 104.93875000000116,
+        "p95": 106.8192909999998,
+        "max": 114.98362499999348,
+        "mean": 65.70503735199992
+      }
+    }
+  ],
+  "elapsedMs": 65891.267708,
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p02-49120148705-1"
+}

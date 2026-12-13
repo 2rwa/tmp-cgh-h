@@ -14,3 +14,6 @@ P03 7/7 unresolved cases restored exact state before next opening with one legal
 
 ## P05 Native encoder
 Shared C++17/MSL bit-exact full-frame implementation in src/metal. CPU hosted regression passed 70,528 fixtures, see p05-native-cpu.json. M1 hardware validation pending. No browser.
+
+## M1 results
+P02 1000 legal edits: 518 full state matches in 0–1 frames after last changed recording frame, 482 censored at 4096, all mirrored and next opening changed. Mean ECC rebuild/delta check 16.501ms, replay47.538ms, total64.040ms. Local synthetic prefix; not full disc. See p02-m1-1000.json. P05 Apple M1 full 70528 cases bit-exact, CPU204.302ms, GPU14.9157/12.0053ms (wall17.0071/12.3379ms). See p05-native-m1.json. P03 state steering should be regular operation, not exceptional. Raw P02 trials retained on runner and Actions artifact; not copied in this commit.

@@ -1,0 +1,27 @@
+{
+  "runId": 49122370990,
+  "jobId": 151106355698,
+  "runner": "mmini",
+  "sourceCommit": "5195c3edb556ad559d79d3f7247d5b68bbb6bf1e",
+  "device": "Apple M1",
+  "cases": 70528,
+  "NRZIbits": 104945664,
+  "mismatches": 0,
+  "cpuMs": 204.302,
+  "passes": [
+    {
+      "gpuMs": 14.9157,
+      "wallMs": 17.0071
+    },
+    {
+      "gpuMs": 12.0053,
+      "wallMs": 12.3379
+    }
+  ],
+  "recommendedWorkingSet": 12713115648,
+  "maxBufferLength": 9534832640,
+  "allocatedBytes": 23887872,
+  "threadsPerGroup": 128,
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p05-49122370990-1",
+  "caveat": "Independent frames with CPU-derived entry states; not GPU chained ECC/host editing; excludes fixture generation and validation time."
+}
