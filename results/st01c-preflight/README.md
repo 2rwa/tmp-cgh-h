@@ -11,3 +11,6 @@ P03 7/7 unresolved cases restored exact state before next opening with one legal
 
 ## P04 pilot
 16 legal direct-host edits with exact separate dark-ECC state control where needed. Results: p04-pilot16.json and p04-pilot16-stereo.png (target / baseline / best rows, L/R columns, shared sqrt-intensity scale). Model and protocol: p04-protocol.md. Local two-frame mask, not full-aperture reconstruction. Node reproduction: `node src/stereo/st01c-p04-cli.mjs OUTPUT 16 192`. Full candidate metrics retained. Timing is JS connector environment, not M1.
+
+## P05 Native encoder
+Shared C++17/MSL bit-exact full-frame implementation in src/metal. CPU hosted regression passed 70,528 fixtures, see p05-native-cpu.json. M1 hardware validation pending. No browser.

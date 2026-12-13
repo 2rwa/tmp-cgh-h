@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13 JST",
+  "sourceCommit": "5195c3edb556ad559d79d3f7247d5b68bbb6bf1e",
+  "runnerRepo": "2rwa/d-br",
+  "runnerCommit": "6d355df8b3e7cde40feab31009f1b169053a4336",
+  "runId": 49122370990,
+  "cpuJobId": 151106355994,
+  "cpuRunner": "GitHub Actions 1000006401 (ubuntu-latest)",
+  "cpuStatus": "success",
+  "cases": 70528,
+  "qCount": 65536,
+  "entranceCases": 2496,
+  "legalChronologicalFrames": 2496,
+  "wordCount": 1408,
+  "seed": "0x6f2ab891",
+  "inputBytes": 112,
+  "outputBytes": 220,
+  "NRZIbitsPerCase": 1488,
+  "totalComparedNRZIbits": 104945664,
+  "CPUencodeMs": 356.101,
+  "CPUframesPerSecond": 198056.16945754155,
+  "CPUcomparison": "memcmp entire output record against JS oracle; zero mismatches",
+  "firstRun": {
+    "runId": 49122270597,
+    "cpuJobId": 151106047024,
+    "status": "failure",
+    "reason": "-Werror=misleading-indentation in encoder.hpp, braces fixed; not a waveform mismatch"
+  },
+  "metalJobId": 151106355698,
+  "metalStatusAtObservation": "queued; not compiled or executed",
+  "limitations": "CPU hosted runner timing not M1. Legal chronological inputs have JS-calculated entrance states, not native chain execution. No optical/ECC generation GPU test, no ISO search yet."
+}
