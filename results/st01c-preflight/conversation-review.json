@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13 JST",
+  "kind": "conversation calculations; not hardware",
+  "source": "bbaa86e18c3b0e81d68f9b3b3d76b0e32f2a6474",
+  "ecc": {
+    "seed": "0x7219e7ab",
+    "trials": 1000,
+    "changedBytes": {
+      "min": 221,
+      "p50": 264,
+      "p95": 265,
+      "max": 265,
+      "mean": 262.089
+    },
+    "changedFrames": {
+      "min": 17,
+      "p50": 34,
+      "p95": 35,
+      "max": 35,
+      "mean": 26.993
+    },
+    "spanFrames": {
+      "min": 391,
+      "p50": 392,
+      "p95": 399,
+      "max": 416,
+      "mean": 392.416
+    },
+    "categories": {
+      "PO": 78736,
+      "PI": 178409,
+      "payload": 1000,
+      "EDC": 3944
+    }
+  },
+  "geometry": {
+    "radiusMm": 40,
+    "apertureMm": 5,
+    "turns": 6832,
+    "segments": 6931,
+    "cells": 252569697,
+    "maxRowSectors": 2,
+    "maxRowBlocks": 2,
+    "uniqueSectors": 13437,
+    "uniqueBlocks": 7245,
+    "hostSupportMiB": 226.40625,
+    "spanBlocks": 20826,
+    "spanMiB": 650.8125,
+    "maxRowLengthMm": 5.0038154
+  },
+  "mirror": {
+    "seed": "0x7bd1781a",
+    "trials": 32,
+    "framesPerTrial": 256,
+    "mirrored": 32,
+    "broken": 0,
+    "firstBreak": [
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256
+    ],
+    "caveat": "constructed mirror entrance, not host edit probability"
+  }
+}
