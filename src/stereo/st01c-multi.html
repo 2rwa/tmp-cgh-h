@@ -1,0 +1,5 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>MT4 multi-track WebGPU</title><pre id="status">script-start</pre><script type="module">
+import {buildMulti,evaluateMulti} from './st01c-multi.mjs';
+const el=document.getElementById('status'),stage=s=>{el.textContent=s;console.log(s)};
+try{const m=await (await fetch('../../results/st01a/metrics.json')).json(),p=new URLSearchParams(location.search),C=Number(p.get('c')||4096),R=Number(p.get('r')||4);stage('cpu-fixture');const t=performance.now(),f=buildMulti(m,R,C),buildMs=performance.now()-t,gpu=await evaluateMulti(f,stage);el.textContent=JSON.stringify({gpu,buildMs},null,2);document.documentElement.dataset.status=gpu.ok?'ok':'failed'}catch(e){el.textContent=String(e.stack||e);document.documentElement.dataset.status='failed'}
+</script></html>
