@@ -26,3 +26,6 @@ Run 49124103002 succeeded. All 59,745,088 frames / 143,618 ECC blocks, 252,569,6
 
 ## P07-B full aperture baseline
 Run 49124655777 passed convergence; fine tile 40×40 direct L2 0.0109185%, retina coarse/fine L2 0.0414573%, ROI fraction L4.5853%/R3.5942%. Random legal raw image not optimized. See p07-aperture-m1.json and p07-baseline-stereo.png. Storage lifecycle: docs/discussions/2026-12-14-st01c-storage-policy.md.
+
+## P07-C legal joint edit
+Run 49130625707 succeeded: loss 16.078480496882936 → 16.04705826902363, two host bytes, 41713 illuminated changes, full wave delta bit-exact; independent retina relative L2 1.2445095480459619e-8. Working ISO deleted; verified generation checkpoints/wave/pupil and accepted patch retained. See p07-neighborhood-m1.json.
