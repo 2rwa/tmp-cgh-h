@@ -1,0 +1,325 @@
+{
+  "experiment": "P03 single-byte dark ECC control pilot",
+  "model": "Same P02 local synthetic baseline. Separate complete control ECC block between two passages; first passing random legal single-byte edit among 32; state-only screen from exact oracle and full ECC/NRZI verification of selected candidate. This is not same-ECC parity steering, not full disc and not optical reconstruction.",
+  "cases": [
+    {
+      "group": 0,
+      "trial": 0,
+      "index": 15229,
+      "xor": 50,
+      "mode": "zero",
+      "block": 52162,
+      "dummy": 52163,
+      "open": [
+        32289207447,
+        32289244980
+      ],
+      "nextOpen": [
+        32291089390,
+        32291126923
+      ],
+      "dummyRange": [
+        32289314304,
+        32289933311
+      ],
+      "incoming": {
+        "st": 3,
+        "d": -6,
+        "l": 1,
+        "index": 21699808
+      },
+      "baseline": {
+        "st": 3,
+        "d": 0,
+        "l": 1,
+        "index": 21699808
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37534,
+      "attempts": 1,
+      "selected": {
+        "index": 17110,
+        "xor": 48,
+        "syncBoundaryAbsolute": 21700225,
+        "framesBeforeNextOpening": 775,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 248
+      }
+    },
+    {
+      "group": 0,
+      "trial": 1,
+      "index": 1491,
+      "xor": 202,
+      "mode": "zero",
+      "block": 52162,
+      "dummy": 52163,
+      "open": [
+        32289207447,
+        32289244980
+      ],
+      "nextOpen": [
+        32291089390,
+        32291126923
+      ],
+      "dummyRange": [
+        32289314304,
+        32289933311
+      ],
+      "incoming": {
+        "st": 3,
+        "d": 0,
+        "l": -1,
+        "index": 21699808
+      },
+      "baseline": {
+        "st": 3,
+        "d": 0,
+        "l": 1,
+        "index": 21699808
+      },
+      "incomingMirror": true,
+      "unfixedNextDiff": 37534,
+      "attempts": 4,
+      "selected": {
+        "index": 28774,
+        "xor": 90,
+        "syncBoundaryAbsolute": 21700225,
+        "framesBeforeNextOpening": 775,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 265
+      }
+    },
+    {
+      "group": 1,
+      "trial": 0,
+      "index": 23320,
+      "xor": 158,
+      "mode": "random",
+      "block": 52464,
+      "dummy": 52465,
+      "open": [
+        32475689728,
+        32475727261
+      ],
+      "nextOpen": [
+        32477575137,
+        32477612670
+      ],
+      "dummyRange": [
+        32476254720,
+        32476873727
+      ],
+      "incoming": {
+        "st": 3,
+        "d": 0,
+        "l": 1,
+        "index": 21825440
+      },
+      "baseline": {
+        "st": 1,
+        "d": -2,
+        "l": 1,
+        "index": 21825440
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37534,
+      "attempts": 1,
+      "selected": {
+        "index": 20151,
+        "xor": 87,
+        "syncBoundaryAbsolute": 21825857,
+        "framesBeforeNextOpening": 470,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 263
+      }
+    },
+    {
+      "group": 2,
+      "trial": 0,
+      "index": 21140,
+      "xor": 178,
+      "mode": "random",
+      "block": 52467,
+      "dummy": 52468,
+      "open": [
+        32477575137,
+        32477612670
+      ],
+      "nextOpen": [
+        32479460583,
+        32479498115
+      ],
+      "dummyRange": [
+        32478111744,
+        32478730751
+      ],
+      "incoming": {
+        "st": 4,
+        "d": 6,
+        "l": 1,
+        "index": 21826688
+      },
+      "baseline": {
+        "st": 2,
+        "d": 2,
+        "l": -1,
+        "index": 21826688
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37533,
+      "attempts": 3,
+      "selected": {
+        "index": 17234,
+        "xor": 246,
+        "syncBoundaryAbsolute": 21827105,
+        "framesBeforeNextOpening": 489,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 263
+      }
+    },
+    {
+      "group": 2,
+      "trial": 3,
+      "index": 26617,
+      "xor": 50,
+      "mode": "random",
+      "block": 52467,
+      "dummy": 52468,
+      "open": [
+        32477575137,
+        32477612670
+      ],
+      "nextOpen": [
+        32479460583,
+        32479498115
+      ],
+      "dummyRange": [
+        32478111744,
+        32478730751
+      ],
+      "incoming": {
+        "st": 3,
+        "d": 2,
+        "l": -1,
+        "index": 21826688
+      },
+      "baseline": {
+        "st": 2,
+        "d": 2,
+        "l": -1,
+        "index": 21826688
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37533,
+      "attempts": 3,
+      "selected": {
+        "index": 11437,
+        "xor": 145,
+        "syncBoundaryAbsolute": 21827105,
+        "framesBeforeNextOpening": 489,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 265
+      }
+    },
+    {
+      "group": 3,
+      "trial": 0,
+      "index": 3996,
+      "xor": 231,
+      "mode": "alternating",
+      "block": 52772,
+      "dummy": 52773,
+      "open": [
+        32666292836,
+        32666330368
+      ],
+      "nextOpen": [
+        32668181781,
+        32668219314
+      ],
+      "dummyRange": [
+        32666909184,
+        32667528191
+      ],
+      "incoming": {
+        "st": 3,
+        "d": 0,
+        "l": -1,
+        "index": 21953568
+      },
+      "baseline": {
+        "st": 1,
+        "d": -6,
+        "l": 1,
+        "index": 21953568
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37534,
+      "attempts": 1,
+      "selected": {
+        "index": 101,
+        "xor": 167,
+        "syncBoundaryAbsolute": 21953986,
+        "framesBeforeNextOpening": 437,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 263
+      }
+    },
+    {
+      "group": 3,
+      "trial": 3,
+      "index": 32723,
+      "xor": 85,
+      "mode": "alternating",
+      "block": 52772,
+      "dummy": 52773,
+      "open": [
+        32666292836,
+        32666330368
+      ],
+      "nextOpen": [
+        32668181781,
+        32668219314
+      ],
+      "dummyRange": [
+        32666909184,
+        32667528191
+      ],
+      "incoming": {
+        "st": 3,
+        "d": -2,
+        "l": 1,
+        "index": 21953568
+      },
+      "baseline": {
+        "st": 1,
+        "d": -6,
+        "l": 1,
+        "index": 21953568
+      },
+      "incomingMirror": false,
+      "unfixedNextDiff": 37534,
+      "attempts": 3,
+      "selected": {
+        "index": 9522,
+        "xor": 7,
+        "syncBoundaryAbsolute": 21953986,
+        "framesBeforeNextOpening": 437,
+        "exitEqual": false,
+        "verifiedNextDiff": 0,
+        "recordingChanged": 265
+      }
+    }
+  ],
+  "successes": 7,
+  "trials": 7,
+  "elapsedMs": 20576,
+  "execution": "JS connector execution environment; not M1 timing"
+}

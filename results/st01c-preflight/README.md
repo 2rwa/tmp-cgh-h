@@ -4,3 +4,7 @@
 - Next step: P03 steering and P04 adjoint after assessing P02. No claim of Metal implementation or legal stereo image yet.
 
 Reproduce the conversation summary: `node src/stereo/st01c-review-diagnostics.mjs /tmp/review.json`. The geometry count is a numerical root/interval computation in the existing MT4 model, not a physical measurement. Compare parsed values with conversation-review.json.
+
+## P02/P03 pilots
+P02 16 trials in JS connector execution environment, cap 1500, 9 complete at +1 frame, 7 censored and mirrored with entire next passage inverted. See p02-pilot16.json. Full 1000-trial M1 run 49120148705 was queued at pilot time.
+P03 7/7 unresolved cases restored exact state before next opening with one legal edit in a separate wholly unilluminated ECC block, verified full ECC rebuild and next-passage NRZI. See p03-control-pilot.json and reproduce using `node src/stereo/st01c-p03-control.mjs OUTPUT.json`. This does not establish same-block PO control or general success rates; state-only screening uses the same oracle, not a separately written encoder. Timings not M1 hardware measurements.

@@ -1,0 +1,171 @@
+{
+  "sourceCommit": "1535ce0eefbc7280a5e33d7954dd91014bd5a2bd",
+  "execution": "JS connector execution environment; not M1 timing",
+  "command": "node src/stereo/st01c-p02-resync.mjs OUTPUT 16 1500",
+  "trials": 16,
+  "complete": 9,
+  "LsyncCompleteFrames": 1,
+  "censored": 7,
+  "mirrorAtEnd": 7,
+  "nextOpeningChanged": 7,
+  "changedBytes": {
+    "min": 221,
+    "p50": 263,
+    "p95": 265,
+    "max": 265,
+    "mean": 256.125
+  },
+  "processedFrames": {
+    "min": 392,
+    "p50": 401,
+    "p95": 1899,
+    "max": 1899,
+    "mean": 1050.3125
+  },
+  "rows": [
+    {
+      "group": 0,
+      "trial": 0,
+      "index": 15229,
+      "xor": 50,
+      "Lsync": null,
+      "nextOpenDiff": 37534,
+      "Ldiff": 2408398
+    },
+    {
+      "group": 0,
+      "trial": 1,
+      "index": 1491,
+      "xor": 202,
+      "Lsync": null,
+      "nextOpenDiff": 37534,
+      "Ldiff": 2502102
+    },
+    {
+      "group": 0,
+      "trial": 2,
+      "index": 3975,
+      "xor": 42,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 275756
+    },
+    {
+      "group": 0,
+      "trial": 3,
+      "index": 30933,
+      "xor": 136,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 236222
+    },
+    {
+      "group": 1,
+      "trial": 0,
+      "index": 23320,
+      "xor": 158,
+      "Lsync": null,
+      "nextOpenDiff": 37534,
+      "Ldiff": 2501848
+    },
+    {
+      "group": 1,
+      "trial": 1,
+      "index": 12263,
+      "xor": 94,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 269802
+    },
+    {
+      "group": 1,
+      "trial": 2,
+      "index": 1419,
+      "xor": 114,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 387710
+    },
+    {
+      "group": 1,
+      "trial": 3,
+      "index": 634,
+      "xor": 203,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 445516
+    },
+    {
+      "group": 2,
+      "trial": 0,
+      "index": 21140,
+      "xor": 178,
+      "Lsync": null,
+      "nextOpenDiff": 37533,
+      "Ldiff": 2499884
+    },
+    {
+      "group": 2,
+      "trial": 1,
+      "index": 3343,
+      "xor": 76,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 272536
+    },
+    {
+      "group": 2,
+      "trial": 2,
+      "index": 7183,
+      "xor": 192,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 291794
+    },
+    {
+      "group": 2,
+      "trial": 3,
+      "index": 26617,
+      "xor": 50,
+      "Lsync": null,
+      "nextOpenDiff": 37533,
+      "Ldiff": 2501604
+    },
+    {
+      "group": 3,
+      "trial": 0,
+      "index": 3996,
+      "xor": 231,
+      "Lsync": null,
+      "nextOpenDiff": 37534,
+      "Ldiff": 2431838
+    },
+    {
+      "group": 3,
+      "trial": 1,
+      "index": 25422,
+      "xor": 125,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 292016
+    },
+    {
+      "group": 3,
+      "trial": 2,
+      "index": 20135,
+      "xor": 221,
+      "Lsync": 1,
+      "nextOpenDiff": 0,
+      "Ldiff": 197430
+    },
+    {
+      "group": 3,
+      "trial": 3,
+      "index": 32723,
+      "xor": 85,
+      "Lsync": null,
+      "nextOpenDiff": 37534,
+      "Ldiff": 2650470
+    }
+  ]
+}
