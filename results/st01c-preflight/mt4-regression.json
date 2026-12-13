@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "f52cc63be47909f04a311e2ccb9a1f6fb556d276",
+  "runnerRepo": "2rwa/d-br",
+  "runnerCommit": "72b4048526cc19803fbb28b86b97df6eae41f7bd",
+  "runId": 49127967661,
+  "jobId": 151124099510,
+  "status": "success",
+  "runner": "ubuntu-latest",
+  "tests": [
+    {
+      "build": "O1 ASan+UBSan",
+      "points": 40006,
+      "maxErrorMm": 4.263256414560601e-14,
+      "recovered": 15,
+      "rejected": 12,
+      "sorted": 40006
+    },
+    {
+      "build": "O3 march=native",
+      "points": 40006,
+      "maxErrorMm": 3.6721120398669735e-10,
+      "recovered": 15,
+      "rejected": 12,
+      "sorted": 40006
+    }
+  ],
+  "invalidIntervalFiles": [
+    "empty",
+    "short",
+    "overlap",
+    "outside"
+  ],
+  "validOutputBytes": 72,
+  "caveat": "M1 renderer rebuild not yet run after patch. Existing full-aperture baseline numerical result was generated before patch."
+}
