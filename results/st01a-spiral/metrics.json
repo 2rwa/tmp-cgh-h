@@ -1,0 +1,166 @@
+{
+  "model": "absolute fixed-pitch spiral center quadrature of six continuous complex packets; full-pitch area p*T; no gaps or finite cell form factor; sparse pupil checks only",
+  "radius_mm": 40,
+  "azimuth_rad": 3.9057638396052496,
+  "theta_unwrapped_rad": 135852.65529036944,
+  "origin_radius_mm": 24,
+  "pitch_mm": 0.00074,
+  "T_mm": 0.00013333333333333334,
+  "packet_cutoff_widths": 5,
+  "total_cell_visits": 7449290,
+  "rows": [
+    {
+      "packet": 0,
+      "trackCount": 477,
+      "cellVisits": 1241551,
+      "firstChannel": 29816432843,
+      "lastChannel": 30692721978,
+      "firstBlock": 48168,
+      "lastBlock": 49583,
+      "maxLocalArcResidual_mm": 3.3306690738754696e-16
+    },
+    {
+      "packet": 1,
+      "trackCount": 477,
+      "cellVisits": 1241552,
+      "firstChannel": 31424033555,
+      "lastChannel": 32314763876,
+      "firstBlock": 50765,
+      "lastBlock": 52204,
+      "maxLocalArcResidual_mm": 3.3306690738754696e-16
+    },
+    {
+      "packet": 2,
+      "trackCount": 478,
+      "cellVisits": 1241553,
+      "firstChannel": 30820408460,
+      "lastChannel": 31707616791,
+      "firstBlock": 49790,
+      "lastBlock": 51223,
+      "maxLocalArcResidual_mm": 3.3306690738754696e-16
+    },
+    {
+      "packet": 3,
+      "trackCount": 478,
+      "cellVisits": 1241555,
+      "firstChannel": 33522943937,
+      "lastChannel": 34434104926,
+      "firstBlock": 54155,
+      "lastBlock": 55627,
+      "maxLocalArcResidual_mm": 3.3306690738754696e-16
+    },
+    {
+      "packet": 4,
+      "trackCount": 476,
+      "cellVisits": 1241525,
+      "firstChannel": 31817901202,
+      "lastChannel": 32710246761,
+      "firstBlock": 51401,
+      "lastBlock": 52843,
+      "maxLocalArcResidual_mm": 2.7755575615628914e-16
+    },
+    {
+      "packet": 5,
+      "trackCount": 476,
+      "cellVisits": 1241554,
+      "firstChannel": 35634153340,
+      "lastChannel": 36559676880,
+      "firstBlock": 57566,
+      "lastBlock": 59061,
+      "maxLocalArcResidual_mm": 2.7755575615628914e-16
+    }
+  ],
+  "comparisons": [
+    {
+      "eye": 0,
+      "u": 0,
+      "v": 0,
+      "discrete": [
+        0.013456770681749164,
+        0.01721593052698387
+      ],
+      "continuous": [
+        0.013456770681495832,
+        0.017215930526880665
+      ],
+      "relative_error": 1.2518701063371955e-11
+    },
+    {
+      "eye": 0,
+      "u": 1,
+      "v": 0,
+      "discrete": [
+        0.01059182704289475,
+        0.01735756545689323
+      ],
+      "continuous": [
+        0.010591827042986392,
+        0.017357565456847555
+      ],
+      "relative_error": 5.035591409732497e-12
+    },
+    {
+      "eye": 0,
+      "u": -0.7,
+      "v": 0.8,
+      "discrete": [
+        -0.010344640863756006,
+        -0.010944518661020511
+      ],
+      "continuous": [
+        -0.010344640863778207,
+        -0.010944518661080704
+      ],
+      "relative_error": 4.260172537587059e-12
+    },
+    {
+      "eye": 1,
+      "u": 0,
+      "v": 0,
+      "discrete": [
+        -0.016835897784092446,
+        0.028495552879898658
+      ],
+      "continuous": [
+        -0.016835897784067664,
+        0.02849555287975467
+      ],
+      "relative_error": 4.414415660369322e-12
+    },
+    {
+      "eye": 1,
+      "u": 1,
+      "v": 0,
+      "discrete": [
+        -0.0059417500162388245,
+        0.012001507094684493
+      ],
+      "continuous": [
+        -0.005941750016138919,
+        0.012001507094606685
+      ],
+      "relative_error": 9.45575969827323e-12
+    },
+    {
+      "eye": 1,
+      "u": -0.7,
+      "v": 0.8,
+      "discrete": [
+        0.0068494356520639385,
+        -0.0009404125374947448
+      ],
+      "continuous": [
+        0.006849435651878712,
+        -0.0009404125377929706
+      ],
+      "relative_error": 5.0778413741438753e-11
+    }
+  ],
+  "max_relative_error": 5.0778413741438753e-11,
+  "limitations": [
+    "packet contributions are summed linearly; counts include overlaps",
+    "continuous ideal reflectivity sampled at cell centers; incident carrier cancels at centers",
+    "not a full pupil reconstruction or binary/EFMPlus simulation",
+    "no finite mark width, substrate, efficiency or physical measurements"
+  ]
+}
