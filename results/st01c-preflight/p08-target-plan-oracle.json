@@ -1,0 +1,145 @@
+{
+  "sourceCommit": "50fb61b2d9b4d44ded628d390ec7fdc520d14f9b",
+  "execution": "JS independent geometry and slot oracle, not native C++ or GPU execution",
+  "intervals": 6931,
+  "rows": 336,
+  "options": 1344,
+  "moved": 92,
+  "maxShift": 1,
+  "crossTargetEccSpansDisjoint": true,
+  "windows": [
+    {
+      "packet": 0,
+      "target": [
+        -0.9356435643564357,
+        -0.3465346534653465
+      ],
+      "centerInterval": 2108,
+      "centerErrorMm": 0.00002579667027957644,
+      "firstInterval": 2081,
+      "lastInterval": 2136,
+      "options": 224,
+      "empty": 14,
+      "moved": 14,
+      "maxShift": 1,
+      "radialSpanMm": 0.040841941752488786,
+      "pitchRangeMm": [
+        0.0007414408846774245,
+        0.0007437246141390741
+      ],
+      "firstHostBlock": 48599,
+      "lastDarkBlock": 48764
+    },
+    {
+      "packet": 1,
+      "target": [
+        -0.29207920792079206,
+        -0.3465346534653465
+      ],
+      "centerInterval": 2975,
+      "centerErrorMm": 0.0002280765718277178,
+      "firstInterval": 2948,
+      "lastInterval": 3003,
+      "options": 224,
+      "empty": 16,
+      "moved": 16,
+      "maxShift": 1,
+      "radialSpanMm": 0.04084214175473688,
+      "pitchRangeMm": [
+        0.0007416483883515568,
+        0.0007434238560986017
+      ],
+      "firstHostBlock": 51198,
+      "lastDarkBlock": 51366
+    },
+    {
+      "packet": 2,
+      "target": [
+        -0.5327868852459017,
+        0.42295081967213116
+      ],
+      "centerInterval": 2652,
+      "centerErrorMm": 0.00033861893479425476,
+      "firstInterval": 2625,
+      "lastInterval": 2680,
+      "options": 224,
+      "empty": 14,
+      "moved": 14,
+      "maxShift": 1,
+      "radialSpanMm": 0.04084311921418071,
+      "pitchRangeMm": [
+        0.0007414245658675656,
+        0.0007439501691315353
+      ],
+      "firstHostBlock": 50225,
+      "lastDarkBlock": 50392
+    },
+    {
+      "packet": 3,
+      "target": [
+        0.5327868852459017,
+        0.42295081967213116
+      ],
+      "centerInterval": 4086,
+      "centerErrorMm": 0.0003544866840743399,
+      "firstInterval": 4059,
+      "lastInterval": 4114,
+      "options": 224,
+      "empty": 16,
+      "moved": 16,
+      "maxShift": 1,
+      "radialSpanMm": 0.04084297473426357,
+      "pitchRangeMm": [
+        0.0007417203205892786,
+        0.0007435804493246545
+      ],
+      "firstHostBlock": 54591,
+      "lastDarkBlock": 54762
+    },
+    {
+      "packet": 4,
+      "target": [
+        -0.13517915309446255,
+        -0.24429967426710097
+      ],
+      "centerInterval": 3185,
+      "centerErrorMm": 0.00002784832033816964,
+      "firstInterval": 3158,
+      "lastInterval": 3213,
+      "options": 224,
+      "empty": 15,
+      "moved": 15,
+      "maxShift": 1,
+      "radialSpanMm": 0.040841748561523825,
+      "pitchRangeMm": [
+        0.0007417681696516298,
+        0.0007433698117987053
+      ],
+      "firstHostBlock": 51834,
+      "lastDarkBlock": 52002
+    },
+    {
+      "packet": 5,
+      "target": [
+        1.3469055374592833,
+        -0.24429967426710097
+      ],
+      "centerInterval": 5181,
+      "centerErrorMm": 0.00010659314448902002,
+      "firstInterval": 5154,
+      "lastInterval": 5209,
+      "options": 224,
+      "empty": 17,
+      "moved": 17,
+      "maxShift": 1,
+      "radialSpanMm": 0.0408409129867644,
+      "pitchRangeMm": [
+        0.0007419012609206632,
+        0.0007431538427242756
+      ],
+      "firstHostBlock": 58003,
+      "lastDarkBlock": 58177
+    }
+  ],
+  "regressionRunId": 49134341824
+}
