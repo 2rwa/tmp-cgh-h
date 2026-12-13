@@ -40,3 +40,6 @@ src/cgh10/{geometry,optics,ecc,projection,optimizer}, scripts/cgh10, tests/cgh10
 
 ## v0.3 追加ログ・ゲート（優先適用）
 [計算量解放・E0ゲート v0.3](2026-12-13-cgh10-compute-budget-v03.md)。N_record_changed（全block/開口）、support frames、L_diff/L_span/L_sync、再生frame数、未同期/右打切り、NRZI極性不一致、EDC不変、GPU窓延長、候補別勾配/CPU exact差、top-k recall、CPU採用判定、独立full replay、装置/RAM/VRAM/usable memory/API limits、FFT pad/scratch/peak、forward/adjoint/transfer/encoder throughput、Q1 budget ladder と Q2 固定/比例目標を保存。E0実測と数値照合が巨大化・GPU経路選択の優先gate。GPU近似スコアのみで採用不可。D06a prefix、D06b単一スポット、D06c 4画面主比較、D06d 16点補助。有限探索結果から符号制約の理論限界を断定しない。
+
+## v0.4 追加ログ・ゲート
+[GPU探索アーキテクチャ v0.4](2026-12-13-cgh10-search-architecture-v04.md)。E0-08のsegment長、DSV bin、table/cache/transfer/build時間、exact state/wave一致、近似recall/fallback、O0〜O6別予算、候補attempted/unique/feasible/scored/exact/accepted、anneal current/best/温度/乱数/交換、population lineage、D08 conditional rankと光学性能、D09 ensemble定義/seed/nominal/holdout/Pareto、D07固定/比例目標、E6'外挿残差を保存。GPUは近似提案のみ。annealの一時状態はCPU exact評価した合法hostで事前受理規則に従い、best成果は改善時のみ更新。E0-08 exact modeは逐次参照完全一致、近似modeは事前recall gateとCPU fallback必須。
