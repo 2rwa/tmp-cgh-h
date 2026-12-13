@@ -37,11 +37,11 @@ static std::string readText(const std::string& p){std::ifstream f(p);if(!f)throw
 int main(int argc,char**argv){@autoreleasepool{try{
  require(argc==6,"usage: aperture-render baseline geometry-check.bin out tiles-per-axis shader");
  std::string root=argv[1],out=argv[3];int nt=std::stoi(argv[4]);require(nt==20||nt==40,"tile size");std::filesystem::create_directories(out);
- auto start=Clock::now();MT4 geo;auto checks=load<GeoCheck>(argv[2]);double geoerr=0;
- for(auto c:checks){int j=-1;auto p=geo.point(c.index,j);geoerr=std::max(geoerr,std::hypot(p[0]-c.x,p[1]-c.y));}require(geoerr<1e-8,"geometry oracle mismatch");
+ auto start=Clock::now();MT4 geo;auto checks=load<GeoCheck>(argv[2]);double geoerr=0;require(!checks.empty(),"empty geometry checks");
+ for(auto c:checks){require(std::isfinite(c.x)&&std::isfinite(c.y),"nonfinite geometry reference");int j=-1;auto p=geo.point(c.index,j);geoerr=std::max(geoerr,std::hypot(p[0]-c.x,p[1]-c.y));}require(geoerr<1e-8,"geometry oracle mismatch");
  auto intervals=load<Interval>(root+"/fixture/intervals.bin");auto wave=load<uint8_t>(root+"/aperture-wave.bin");
  std::vector<uint64_t> offsets(intervals.size()+1);for(size_t i=0;i<intervals.size();i++){require(intervals[i].last>=intervals[i].first&&(!i||intervals[i-1].last<intervals[i].first),"interval order");offsets[i+1]=offsets[i]+intervals[i].last-intervals[i].first+1;}
- require(wave.size()==(offsets.back()+7)/8,"wave size");const double area=geo.pitch40*MT4::T,side=5.0/nt,step=.2;const int half=int(std::ceil(k*std::sqrt(2.0)*side/(2*D*step)))+3,G=2*half+1,tiles=nt*nt;const size_t GG=size_t(G)*G,grids=2ull*tiles*GG;
+ require(wave.size()==(offsets.back()+7)/8,"wave size");const double area=geo.pitch40()*MT4::T,side=5.0/nt,step=.2;const int half=int(std::ceil(k*std::sqrt(2.0)*side/(2*D*step)))+3,G=2*half+1,tiles=nt*nt;const size_t GG=size_t(G)*G,grids=2ull*tiles*GG;
  std::array<std::vector<Tile>,2> tile;for(int e=0;e<2;e++){Eye a=eye(e);for(int y=0;y<nt;y++)for(int x=0;x<nt;x++){double cx=-2.5+(x+.5)*side,cy=-2.5+(y+.5)*side,rc=norm3(a.ex-cx,cy,D);tile[e].push_back({cx,cy,rc,((a.ex-cx)*a.nz-D*a.nx)/rc,-cy/rc});}}
  constexpr int K=3;const std::array<std::array<int,2>,K> sample={{{96,96},{159,96},{51,147}}};
  std::array<std::array<std::array<double,4>,K>,2> queries;for(int e=0;e<2;e++)for(int j=0;j<K;j++)queries[e][j]=query(eye(e),sample[j][0],sample[j][1]);
