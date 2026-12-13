@@ -27,13 +27,13 @@ int main(int argc,char**argv){try{
  auto host=load<Byte>(root+"/test-host.bin"),expected=load<Byte>(root+"/test-record.bin");auto states=load<State>(root+"/test-state.bin");State p{1,0,1,0};
  for(uint b=0;b<32;b++){auto r=dvd.build(host.data()+b*HOST,0x30000+16*b);if(std::memcmp(r.data(),expected.data()+b*RECORD,RECORD))throw std::runtime_error("ECC mismatch block "+std::to_string(b));for(uint j=0;j<FRAMES;j++){auto a=input(p,r.data()+j*91);auto s=state(advanceNative(a,table.data())),w=state(encodeNative(a,table.data()));if(!equal(s,w)||!equal(s,states[b*FRAMES+j]))throw std::runtime_error("state mismatch");p=s;}}
  std::cout<<"ISO_NATIVE_ORACLE_PASS blocks=32 frames=13312 recordingBytes=1211392"<<std::endl;
- if(mode=="test")return 0;if(mode!="full")throw std::runtime_error("mode");
- std::filesystem::create_directories(out);HostImage image(out+"/current.iso",TOTAL_HOST,true);
+ if(mode=="test")return 0;if(mode=="replay"&&argc!=5)throw std::runtime_error("replay requires image path");if(mode!="full"&&mode!="replay")throw std::runtime_error("mode");
+ std::filesystem::create_directories(out);HostImage image(mode=="replay"?std::string(argv[4]):out+"/current.iso",TOTAL_HOST,mode=="full");
  // Sparse zero file is a fully defined initial raw host image. Do not pretend it
  // is an ISO9660 filesystem. Explicit deterministic nonzero data in every block.
  auto t=std::chrono::steady_clock::now();uint32_t seed=0x83af1d29;
- for(uint64_t i=0;i<TOTAL_HOST;i+=4){seed^=seed<<13;seed^=seed>>17;seed^=seed<<5;std::memcpy(image.data()+i,&seed,4);}
- image.flush();std::cout<<"ISO_INITIALIZED bytes="<<TOTAL_HOST<<" resident="<<image.residentBytes()<<" footprint="<<footprint()<<std::endl;
+ if(mode=="full"){for(uint64_t i=0;i<TOTAL_HOST;i+=4){seed^=seed<<13;seed^=seed>>17;seed^=seed<<5;std::memcpy(image.data()+i,&seed,4);}
+ image.flush();}std::cout<<"ISO_INITIALIZED bytes="<<TOTAL_HOST<<" resident="<<image.residentBytes()<<" footprint="<<footprint()<<std::endl;
  auto intervals=load<Interval>(root+"/intervals.bin");if(intervals.empty())throw std::runtime_error("no intervals");for(size_t i=0;i<intervals.size();i++)if(intervals[i].first>intervals[i].last||(i&&intervals[i-1].last>=intervals[i].first)||intervals[i].last>=TOTAL_BLOCKS*BLOCK_T)throw std::runtime_error("interval ordering");
  std::ofstream cp(out+"/checkpoints.bin",std::ios::binary),waves(out+"/aperture-wave.bin",std::ios::binary);if(!cp||!waves)throw std::runtime_error("open output");
  p={1,0,1,0};size_t pos=0;uint64_t captured=0,ones=0,encoded=0,blockCount=0;uint8_t byte=0;unsigned bit=0;
