@@ -1,0 +1,381 @@
+{
+  "model": "P04 two adjacent legal frame intervals, hard local illumination mask, full circular pupil and 96x96 retina; exact host/ECC/state-controlled candidate waveforms; local phase gridding approximate optics; not whole 5mm aperture or actual disc prefix",
+  "N": 192,
+  "M": 96,
+  "rows": [
+    {
+      "turn": -1258,
+      "f": 20250954,
+      "block": 48680,
+      "op": [
+        30133403504,
+        30133441038
+      ],
+      "np": [
+        30135244919,
+        30135282453
+      ],
+      "dark": 48681
+    },
+    {
+      "turn": -1257,
+      "f": 20252191,
+      "block": 48683,
+      "op": [
+        30135244919,
+        30135282453
+      ],
+      "np": [
+        30137086366,
+        30137123900
+      ],
+      "dark": 48684
+    }
+  ],
+  "baseBlock": 48678,
+  "eligible": [
+    91,
+    81
+  ],
+  "candidateCount": 16,
+  "attempts": 16,
+  "scale": 3.075481011193576e-8,
+  "weights": {
+    "image": 1,
+    "background": 0.1,
+    "crosstalk": 0.1,
+    "balance": 0.05,
+    "efficiency": 0.05
+  },
+  "targetSum": 73.890259212432,
+  "initialLoss": 0.9138711628674586,
+  "initialParts": {
+    "image": 0.8749120288051492,
+    "background": 0.02369602405875967,
+    "crosstalk": 0.00045799009531014804,
+    "balance": 0.059952563887246395,
+    "efficiency": 0.6709220890508023,
+    "roiEnergy": [
+      13.366073224086836,
+      0.0007973947314382117
+    ],
+    "pointEnergy": [
+      13.359471742157627,
+      0.0028311457432242857,
+      0.0037703361859760644,
+      0.0005190657402215352,
+      0.0002636777523170175,
+      0.000014651238899659503
+    ]
+  },
+  "best": {
+    "row": 1,
+    "block": 48683,
+    "index": 5061,
+    "xor": 96,
+    "control": {
+      "block": 48684,
+      "index": 2255,
+      "xor": 212
+    },
+    "controlAttempts": 1,
+    "nextEntranceExact": true,
+    "changedCells": 840,
+    "linear": -0.03501210302048638,
+    "actual": -0.026331782171355456,
+    "loss": 0.8875393806961032
+  },
+  "bestLoss": 0.8875393806961032,
+  "improvements": 4,
+  "spearman": -0.5058823529411764,
+  "signAgreement": 0.3125,
+  "topK": 4,
+  "topCapture": 0,
+  "adjointCheck": {
+    "cellDot": -0.09635742417999207,
+    "imageDot": -0.09635742417999152,
+    "absError": 5.551115123125783e-16
+  },
+  "finiteDiff": {
+    "analytic": -0.09635742417999207,
+    "finiteDifference": -0.09635743037528233,
+    "absError": 6.19529025303045e-9
+  },
+  "directChecks": [
+    {
+      "name": "baseline",
+      "eye": 0,
+      "relativeL2": 0.000004635089050245154
+    },
+    {
+      "name": "baseline",
+      "eye": 1,
+      "relativeL2": 0.00001606128436442503
+    },
+    {
+      "name": "best",
+      "eye": 0,
+      "relativeL2": 0.0000067636209922934095
+    },
+    {
+      "name": "best",
+      "eye": 1,
+      "relativeL2": 0.000009480501743073847
+    }
+  ],
+  "controlUsed": 8,
+  "grid": [
+    [
+      7,
+      53
+    ],
+    [
+      7,
+      53
+    ]
+  ],
+  "candidates": [
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 6029,
+      "xor": 194,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 1396,
+      "linear": -0.09635742417999207,
+      "actual": 0.12841436010374163,
+      "loss": 1.0422855229712003
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5105,
+      "xor": 100,
+      "control": {
+        "block": 48684,
+        "index": 19968,
+        "xor": 182
+      },
+      "controlAttempts": 2,
+      "nextEntranceExact": true,
+      "changedCells": 91,
+      "linear": -0.032248860901534636,
+      "actual": -0.01859861149457953,
+      "loss": 0.8952725513728791
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 6023,
+      "xor": 160,
+      "control": {
+        "block": 48681,
+        "index": 13949,
+        "xor": 16
+      },
+      "controlAttempts": 2,
+      "nextEntranceExact": true,
+      "changedCells": 1070,
+      "linear": -0.06682704953000676,
+      "actual": 0.12517049538382696,
+      "loss": 1.0390416582512856
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5039,
+      "xor": 76,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 804,
+      "linear": -0.022689421523011594,
+      "actual": -0.010328301415674535,
+      "loss": 0.9035428614517841
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 6003,
+      "xor": 199,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 1482,
+      "linear": -0.11081589897629213,
+      "actual": 0.12796177131068542,
+      "loss": 1.041832934178144
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5109,
+      "xor": 111,
+      "control": {
+        "block": 48684,
+        "index": 2988,
+        "xor": 26
+      },
+      "controlAttempts": 2,
+      "nextEntranceExact": true,
+      "changedCells": 1319,
+      "linear": -0.08584008668390679,
+      "actual": 0.1268023692260959,
+      "loss": 1.0406735320935545
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 5988,
+      "xor": 69,
+      "control": {
+        "block": 48681,
+        "index": 18530,
+        "xor": 40
+      },
+      "controlAttempts": 3,
+      "nextEntranceExact": true,
+      "changedCells": 1472,
+      "linear": -0.09126918644555762,
+      "actual": 0.10550153895046355,
+      "loss": 1.0193727018179222
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5111,
+      "xor": 161,
+      "control": {
+        "block": 48684,
+        "index": 1369,
+        "xor": 70
+      },
+      "controlAttempts": 1,
+      "nextEntranceExact": true,
+      "changedCells": 1326,
+      "linear": -0.1421061136068419,
+      "actual": 0.12015721736243201,
+      "loss": 1.0340283802298906
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 5979,
+      "xor": 70,
+      "control": {
+        "block": 48681,
+        "index": 31304,
+        "xor": 162
+      },
+      "controlAttempts": 1,
+      "nextEntranceExact": true,
+      "changedCells": 480,
+      "linear": -0.030377441857388738,
+      "actual": 0.1192890141903139,
+      "loss": 1.0331601770577725
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5077,
+      "xor": 162,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 186,
+      "linear": -0.05008423291127147,
+      "actual": -0.017772747262799093,
+      "loss": 0.8960984156046595
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 6008,
+      "xor": 165,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 1470,
+      "linear": -0.12650848343619298,
+      "actual": 0.12683150958343414,
+      "loss": 1.0407026724508928
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5106,
+      "xor": 230,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 1394,
+      "linear": -0.10449619962129753,
+      "actual": 0.12289647899177425,
+      "loss": 1.0367676418592329
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 6024,
+      "xor": 169,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 18,
+      "linear": 0.020189787108068125,
+      "actual": 0.028613420738506923,
+      "loss": 0.9424845836059655
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5061,
+      "xor": 96,
+      "control": {
+        "block": 48684,
+        "index": 2255,
+        "xor": 212
+      },
+      "controlAttempts": 1,
+      "nextEntranceExact": true,
+      "changedCells": 840,
+      "linear": -0.03501210302048638,
+      "actual": -0.026331782171355456,
+      "loss": 0.8875393806961032
+    },
+    {
+      "row": 0,
+      "block": 48680,
+      "index": 5987,
+      "xor": 212,
+      "control": null,
+      "controlAttempts": 0,
+      "nextEntranceExact": true,
+      "changedCells": 484,
+      "linear": -0.02829290245908821,
+      "actual": 0.12251440996981977,
+      "loss": 1.0363855728372784
+    },
+    {
+      "row": 1,
+      "block": 48683,
+      "index": 5077,
+      "xor": 165,
+      "control": {
+        "block": 48684,
+        "index": 18047,
+        "xor": 190
+      },
+      "controlAttempts": 1,
+      "nextEntranceExact": true,
+      "changedCells": 1227,
+      "linear": -0.1292475332058976,
+      "actual": 0.056013339236046455,
+      "loss": 0.9698845021035051
+    }
+  ],
+  "elapsedMs": 68242,
+  "execution": "JS connector execution environment; CPU reference, not M1"
+}

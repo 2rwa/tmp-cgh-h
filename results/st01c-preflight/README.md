@@ -8,3 +8,6 @@ Reproduce the conversation summary: `node src/stereo/st01c-review-diagnostics.mj
 ## P02/P03 pilots
 P02 16 trials in JS connector execution environment, cap 1500, 9 complete at +1 frame, 7 censored and mirrored with entire next passage inverted. See p02-pilot16.json. Full 1000-trial M1 run 49120148705 was queued at pilot time.
 P03 7/7 unresolved cases restored exact state before next opening with one legal edit in a separate wholly unilluminated ECC block, verified full ECC rebuild and next-passage NRZI. See p03-control-pilot.json and reproduce using `node src/stereo/st01c-p03-control.mjs OUTPUT.json`. This does not establish same-block PO control or general success rates; state-only screening uses the same oracle, not a separately written encoder. Timings not M1 hardware measurements.
+
+## P04 pilot
+16 legal direct-host edits with exact separate dark-ECC state control where needed. Results: p04-pilot16.json and p04-pilot16-stereo.png (target / baseline / best rows, L/R columns, shared sqrt-intensity scale). Model and protocol: p04-protocol.md. Local two-frame mask, not full-aperture reconstruction. Node reproduction: `node src/stereo/st01c-p04-cli.mjs OUTPUT 16 192`. Full candidate metrics retained. Timing is JS connector environment, not M1.
