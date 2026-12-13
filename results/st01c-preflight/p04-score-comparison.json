@@ -1,0 +1,198 @@
+{
+  "model": "P04 correction pilot, same 16 independently verified legal edits and full pupil. Exact discrete intensity, sparse retinal objective versus dense; no GPU timing, no holdout. Second score is second-order Taylor away from efficiency hinge, with exact hinge on linear-intensity path.",
+  "source": "p04-pilot16.json",
+  "sampledRetinaPixels": [
+    1133,
+    1133
+  ],
+  "denseRetinaPixels": 9216,
+  "baseline": 0.9138711628674586,
+  "sampledBase": 0.9128137758634927,
+  "scores": {
+    "linear": {
+      "spearman": -0.5058823529411764,
+      "signAgreement": 0.3125,
+      "topK": 4,
+      "topCapture": 0,
+      "rmse": 0.17571288838677454
+    },
+    "second": {
+      "spearman": 0.788235294117647,
+      "signAgreement": 0.875,
+      "topK": 4,
+      "topCapture": 4,
+      "rmse": 0.42189269800033946
+    },
+    "intensityAware": {
+      "spearman": 1,
+      "signAgreement": 1,
+      "topK": 4,
+      "topCapture": 4,
+      "rmse": 0.0007841117430024517
+    }
+  },
+  "rows": [
+    {
+      "row": 0,
+      "index": 6029,
+      "xor": 194,
+      "changedCells": 1396,
+      "linear": -0.0963574241799924,
+      "second": 0.5991254276240615,
+      "intensityAware": 0.12922806911727314,
+      "actual": 0.12841436010374163
+    },
+    {
+      "row": 1,
+      "index": 5105,
+      "xor": 100,
+      "changedCells": 91,
+      "linear": -0.03224886090153491,
+      "second": -0.015730091593981314,
+      "intensityAware": -0.01824538017523003,
+      "actual": -0.01859861149457953
+    },
+    {
+      "row": 0,
+      "index": 6023,
+      "xor": 160,
+      "changedCells": 1070,
+      "linear": -0.06682704953000705,
+      "second": 0.5431483361595606,
+      "intensityAware": 0.12619767867440945,
+      "actual": 0.12517049538382696
+    },
+    {
+      "row": 1,
+      "index": 5039,
+      "xor": 76,
+      "changedCells": 804,
+      "linear": -0.022689421523011635,
+      "second": 0.017926173598614786,
+      "intensityAware": -0.009254432449558703,
+      "actual": -0.010328301415674535
+    },
+    {
+      "row": 0,
+      "index": 6003,
+      "xor": 199,
+      "changedCells": 1482,
+      "linear": -0.11081589897629204,
+      "second": 0.6512571053975905,
+      "intensityAware": 0.12891896610302322,
+      "actual": 0.12796177131068542
+    },
+    {
+      "row": 1,
+      "index": 5109,
+      "xor": 111,
+      "changedCells": 1319,
+      "linear": -0.08584008668390689,
+      "second": 0.6769281966725526,
+      "intensityAware": 0.12749681473605134,
+      "actual": 0.1268023692260961
+    },
+    {
+      "row": 0,
+      "index": 5988,
+      "xor": 69,
+      "changedCells": 1472,
+      "linear": -0.09126918644555804,
+      "second": 0.601143735771865,
+      "intensityAware": 0.10647894567385507,
+      "actual": 0.10550153895046355
+    },
+    {
+      "row": 1,
+      "index": 5111,
+      "xor": 161,
+      "changedCells": 1326,
+      "linear": -0.1421061136068414,
+      "second": 0.8751847632021689,
+      "intensityAware": 0.12125108471351287,
+      "actual": 0.12015721736243201
+    },
+    {
+      "row": 0,
+      "index": 5979,
+      "xor": 70,
+      "changedCells": 480,
+      "linear": -0.030377441857388752,
+      "second": 0.4048714161905335,
+      "intensityAware": 0.11972388048109717,
+      "actual": 0.11928901419031368
+    },
+    {
+      "row": 1,
+      "index": 5077,
+      "xor": 162,
+      "changedCells": 186,
+      "linear": -0.050084232911271544,
+      "second": 0.0002561095783347074,
+      "intensityAware": -0.01704343032811928,
+      "actual": -0.017772747262799093
+    },
+    {
+      "row": 0,
+      "index": 6008,
+      "xor": 165,
+      "changedCells": 1470,
+      "linear": -0.12650848343619275,
+      "second": 0.6879446517296616,
+      "intensityAware": 0.1275990741905122,
+      "actual": 0.12683150958343414
+    },
+    {
+      "row": 1,
+      "index": 5106,
+      "xor": 230,
+      "changedCells": 1394,
+      "linear": -0.10449619962129787,
+      "second": 0.7235514718527208,
+      "intensityAware": 0.12364072680748905,
+      "actual": 0.12289647899177425
+    },
+    {
+      "row": 0,
+      "index": 6024,
+      "xor": 169,
+      "changedCells": 18,
+      "linear": 0.020189787108068135,
+      "second": 0.027338146686196524,
+      "intensityAware": 0.02873122488047619,
+      "actual": 0.028613420738506923
+    },
+    {
+      "row": 1,
+      "index": 5061,
+      "xor": 96,
+      "changedCells": 840,
+      "linear": -0.035012103020486254,
+      "second": -0.0280080621452364,
+      "intensityAware": -0.025433268155097055,
+      "actual": -0.026331782171355456
+    },
+    {
+      "row": 0,
+      "index": 5987,
+      "xor": 212,
+      "changedCells": 484,
+      "linear": -0.028292902459088283,
+      "second": 0.5685197300928618,
+      "intensityAware": 0.12295670232394484,
+      "actual": 0.12251440996981977
+    },
+    {
+      "row": 1,
+      "index": 5077,
+      "xor": 165,
+      "changedCells": 1227,
+      "linear": -0.12924753320589685,
+      "second": 0.375650831205391,
+      "intensityAware": 0.05665432191533726,
+      "actual": 0.056013339236046455
+    }
+  ],
+  "elapsedMs": 53944,
+  "execution": "JS connector environment; not M1 hardware timing"
+}
