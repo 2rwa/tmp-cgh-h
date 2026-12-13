@@ -23,3 +23,6 @@ All four configurations passed on M1, run 49123637206. 4×65536 Q at K=12 reprod
 
 ## P07-A full-disc baseline (M1)
 Run 49124103002 succeeded. All 59,745,088 frames / 143,618 ECC blocks, 252,569,697 illuminated cells, 126,284,995 ones. 82.176s encode, 89.344s including mmap initialization. Full host image resident according to mincore; footprint reported separately. Raw host and wave retained on mmini; see p07-baseline-m1.json including hashes. Not ISO9660 or a burned disc.
+
+## P07-B full aperture baseline
+Run 49124655777 passed convergence; fine tile 40×40 direct L2 0.0109185%, retina coarse/fine L2 0.0414573%, ROI fraction L4.5853%/R3.5942%. Random legal raw image not optimized. See p07-aperture-m1.json and p07-baseline-stereo.png. Storage lifecycle: docs/discussions/2026-12-14-st01c-storage-policy.md.
