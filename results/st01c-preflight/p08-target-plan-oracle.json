@@ -141,5 +141,116 @@
       "lastDarkBlock": 58177
     }
   ],
-  "regressionRunId": 49134341824
+  "regressionRunId": 49134341824,
+  "nativeRegression": {
+    "sourceCommit": "50fb61b2d9b4d44ded628d390ec7fdc520d14f9b",
+    "runId": 49134341824,
+    "jobId": 151144529885,
+    "conclusion": "success",
+    "results": [
+      {
+        "target": [
+          -0.9356435643564357,
+          -0.3465346534653465
+        ],
+        "centerInterval": 2108,
+        "centerErrorMm": 0.00002579667027957644,
+        "rows": 56,
+        "options": 224,
+        "empty": 14,
+        "moved": 14,
+        "maxShift": 1,
+        "radialSpanMm": 0.040841941752488786,
+        "firstBlock": 48599,
+        "lastDarkBlock": 48764
+      },
+      {
+        "target": [
+          -0.29207920792079206,
+          -0.3465346534653465
+        ],
+        "centerInterval": 2975,
+        "centerErrorMm": 0.0002280765718277178,
+        "rows": 56,
+        "options": 224,
+        "empty": 16,
+        "moved": 16,
+        "maxShift": 1,
+        "radialSpanMm": 0.04084214175473688,
+        "firstBlock": 51198,
+        "lastDarkBlock": 51366
+      },
+      {
+        "target": [
+          -0.5327868852459017,
+          0.42295081967213116
+        ],
+        "centerInterval": 2652,
+        "centerErrorMm": 0.00033861893479425476,
+        "rows": 56,
+        "options": 224,
+        "empty": 14,
+        "moved": 14,
+        "maxShift": 1,
+        "radialSpanMm": 0.04084311921418071,
+        "firstBlock": 50225,
+        "lastDarkBlock": 50392
+      },
+      {
+        "target": [
+          0.5327868852459017,
+          0.42295081967213116
+        ],
+        "centerInterval": 4086,
+        "centerErrorMm": 0.0003544866840743399,
+        "rows": 56,
+        "options": 224,
+        "empty": 16,
+        "moved": 16,
+        "maxShift": 1,
+        "radialSpanMm": 0.04084297473426357,
+        "firstBlock": 54591,
+        "lastDarkBlock": 54762
+      },
+      {
+        "target": [
+          -0.13517915309446255,
+          -0.24429967426710097
+        ],
+        "centerInterval": 3185,
+        "centerErrorMm": 0.00002784832033816964,
+        "rows": 56,
+        "options": 224,
+        "empty": 15,
+        "moved": 15,
+        "maxShift": 1,
+        "radialSpanMm": 0.040841748561523825,
+        "firstBlock": 51834,
+        "lastDarkBlock": 52002
+      },
+      {
+        "target": [
+          1.3469055374592833,
+          -0.24429967426710097
+        ],
+        "centerInterval": 5181,
+        "centerErrorMm": 0.00010659314448902002,
+        "rows": 56,
+        "options": 224,
+        "empty": 17,
+        "moved": 17,
+        "maxShift": 1,
+        "radialSpanMm": 0.0408409129867644,
+        "firstBlock": 58003,
+        "lastDarkBlock": 58177
+      }
+    ],
+    "legacy": {
+      "rows": 56,
+      "options": 224,
+      "emptyNominal": 14,
+      "moved": 14,
+      "maxShift": 1
+    }
+  }
 }

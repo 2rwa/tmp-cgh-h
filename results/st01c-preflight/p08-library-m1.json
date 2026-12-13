@@ -1,0 +1,86 @@
+{
+  "sourceCommit": "817fe07bd3ed05ea1d30385beaf3ef552d53cea9",
+  "runnerCommit": "a854b9a1b3337e5319619c3b32687b3dba294127",
+  "runId": 49133885447,
+  "jobId": 151143089770,
+  "runner": "mmini",
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p08-library-49133885447-1",
+  "rows": 56,
+  "localOptions": 224,
+  "proposalDomain": 1774080,
+  "uniqueProposals": 1000000,
+  "densePixels": 18432,
+  "gpuImproved": 510913,
+  "initialLoss": 16.04705826902368,
+  "bestExactLoss": 15.938198312546385,
+  "bestGpuLoss": 15.938199043273926,
+  "bestProposalIndex": 907427,
+  "bestIds": [
+    15,
+    19,
+    135
+  ],
+  "cpuChecks": 128,
+  "maxScoreError": 0.0000023355121605561635,
+  "gpuMs": 6611.472083604895,
+  "wallMs": 6697.496375,
+  "fieldCacheBytes": 33030144,
+  "metalAllocated": 34029568,
+  "physFootprint": 147817144,
+  "verifiedLoss": 15.9381983136517,
+  "retinaRelativeL2": 1.2111306580838927e-8,
+  "accepted": true,
+  "selected": {
+    "ids": [
+      15,
+      19,
+      135
+    ],
+    "edits": [
+      {
+        "offset": 1592618796,
+        "before": 44,
+        "after": 64
+      },
+      {
+        "offset": 1592716107,
+        "before": 62,
+        "after": 174
+      },
+      {
+        "offset": 1595542419,
+        "before": 208,
+        "after": 82
+      },
+      {
+        "offset": 1595573801,
+        "before": 21,
+        "after": 1
+      }
+    ],
+    "changedCells": 58432
+  },
+  "plan": {
+    "rows": 56,
+    "options": 224,
+    "emptyNominal": 14,
+    "moved": 14,
+    "maxShift": 1
+  },
+  "localLibrary": {
+    "options": 224,
+    "changedCells": 3874328,
+    "controls": 78
+  },
+  "sha256": {
+    "work.iso": "2699a7b61e3f41a68703109573019511ad35c05aa2f4874109028f0adddb2945",
+    "selected-edits.bin": "e7283760200701457d4f3fb5deae1e668b4d708653e8d58c1ff1132ff35ff315",
+    "library.json": "400ba2dc7ef5f7e07f62c3bf5fd290b2b65cd0913251eb72c8d1de26408527fb",
+    "verified/checkpoints.bin": "5f2e1d36757f129c6fba3ade4325627b9c68fd8de57e28ba6babd245aef2f737",
+    "verified/aperture-wave.bin": "1566e9ffd67878a38f83fb01fee00a5f406a007c5be0ea709c466e43f0277022",
+    "verified/pupil64.bin": "c3f7b4974888fbc9045a1ba8361fb03393b98ef31836096de0a551247a560fbe",
+    "verified/retina64.bin": "3b2a1f1c69f3a9eed15aeeeb5e27e02b901aceffcc2a8c3704588a53a89cf512"
+  },
+  "cleanup": true,
+  "caveat": "One fixed generation; 224 independent local edits and 1M legal triplets, not 1M ECC rebuilds. All 224 proposal metadata in runner library.json and artifact; full ISO deleted. No measured physical image."
+}

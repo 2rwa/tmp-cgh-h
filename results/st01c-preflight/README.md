@@ -29,3 +29,6 @@ Run 49124655777 passed convergence; fine tile 40×40 direct L2 0.0109185%, retin
 
 ## P07-C legal joint edit
 Run 49130625707 succeeded: loss 16.078480496882936 → 16.04705826902363, two host bytes, 41713 illuminated changes, full wave delta bit-exact; independent retina relative L2 1.2445095480459619e-8. Working ISO deleted; verified generation checkpoints/wave/pupil and accepted patch retained. See p07-neighborhood-m1.json.
+
+## P08-A/B
+Run 49133885447 succeeded, 1M distinct legal triplets, loss 16.04705826902368 -> 15.9381983136517; 4 byte patch, 58432 illuminated changes bit-exact, dense retinal L2 1.21113e-8, 6611.47ms GPU scoring; ISO deleted. See p08-library-m1.json. Six target native planner regression run 49134341824 passed 1344 custom option slots plus legacy 224; see p08-target-plan-oracle.json.
