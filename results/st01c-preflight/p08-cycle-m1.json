@@ -1,0 +1,654 @@
+{
+  "sourceCommit": "033c35b808aa7d10ca24906345481688bfe6dfb7",
+  "runnerCommit": "975229bec08a9e0fc93043e140b75e4f83b81f39",
+  "runId": 49134653083,
+  "jobId": 151145489334,
+  "runner": "mmini",
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p08-cycle-49134653083-1",
+  "wallSeconds": 1221,
+  "initialLoss": 16.078480496882936,
+  "generations": [
+    {
+      "generation": 3,
+      "packet": 1,
+      "seed": 1196614,
+      "rows": 56,
+      "localOptions": 224,
+      "proposalDomain": 1774080,
+      "uniqueProposals": 1000000,
+      "densePixels": 18432,
+      "gpuImproved": 413976,
+      "initialLoss": 15.93819831365171,
+      "bestExactLoss": 15.715250189673833,
+      "bestGpuLoss": 15.715250015258789,
+      "bestProposalIndex": 65659,
+      "bestIds": [
+        15,
+        121,
+        141
+      ],
+      "cpuChecks": 128,
+      "maxScoreError": 0.0000018683009983533339,
+      "gpuMs": 6569.028999772854,
+      "wallMs": 6658.118958,
+      "fieldCacheBytes": 33030144,
+      "metalAllocated": 34029568,
+      "physFootprint": 147686072,
+      "verifiedLoss": 15.715250196402527,
+      "retinaRelativeL2": 1.3621604077549521e-8,
+      "accepted": true,
+      "selected": {
+        "ids": [
+          15,
+          121,
+          141
+        ],
+        "edits": [
+          {
+            "offset": 1677983708,
+            "before": 5,
+            "after": 109
+          },
+          {
+            "offset": 1678046857,
+            "before": 19,
+            "after": 217
+          },
+          {
+            "offset": 1680658041,
+            "before": 104,
+            "after": 58
+          },
+          {
+            "offset": 1681153480,
+            "before": 107,
+            "after": 95
+          },
+          {
+            "offset": 1681184508,
+            "before": 72,
+            "after": 151
+          }
+        ],
+        "changedCells": 103374,
+        "options": [
+          {
+            "id": 15,
+            "row": 3,
+            "option": 3,
+            "frame": 21302525,
+            "block": 51207,
+            "dark": 51209,
+            "changedCells": 35148,
+            "controlAttempts": 29,
+            "edits": [
+              {
+                "offset": 1677983708,
+                "before": 5,
+                "after": 109
+              },
+              {
+                "offset": 1678046857,
+                "before": 19,
+                "after": 217
+              }
+            ]
+          },
+          {
+            "id": 121,
+            "row": 30,
+            "option": 1,
+            "frame": 21336477,
+            "block": 51289,
+            "dark": 51290,
+            "changedCells": 34632,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1680658041,
+                "before": 104,
+                "after": 58
+              }
+            ]
+          },
+          {
+            "id": 141,
+            "row": 35,
+            "option": 1,
+            "frame": 21342767,
+            "block": 51304,
+            "dark": 51305,
+            "changedCells": 33594,
+            "controlAttempts": 7,
+            "edits": [
+              {
+                "offset": 1681153480,
+                "before": 107,
+                "after": 95
+              },
+              {
+                "offset": 1681184508,
+                "before": 72,
+                "after": 151
+              }
+            ]
+          }
+        ]
+      },
+      "isoSHA256": "4295b1c623e86fc7f37f868b36156cbc53ee2d67a38481854a34258c7bf124cd",
+      "library": {
+        "options": 224,
+        "rows": 56,
+        "changedCells": 4250217,
+        "controls": 90,
+        "resident": 4706074624
+      }
+    },
+    {
+      "generation": 4,
+      "packet": 2,
+      "seed": 1262151,
+      "rows": 56,
+      "localOptions": 224,
+      "proposalDomain": 1774080,
+      "uniqueProposals": 1000000,
+      "densePixels": 18432,
+      "gpuImproved": 558574,
+      "initialLoss": 15.715250196402591,
+      "bestExactLoss": 15.582023847957878,
+      "bestGpuLoss": 15.582023620605469,
+      "bestProposalIndex": 356805,
+      "bestIds": [
+        29,
+        144,
+        189
+      ],
+      "cpuChecks": 128,
+      "maxScoreError": 0.0000015617510396026546,
+      "gpuMs": 6583.101625379641,
+      "wallMs": 6667.828083,
+      "fieldCacheBytes": 33030144,
+      "metalAllocated": 34029568,
+      "physFootprint": 147653304,
+      "verifiedLoss": 15.582023855280458,
+      "retinaRelativeL2": 1.2708549695261918e-8,
+      "accepted": true,
+      "selected": {
+        "ids": [
+          29,
+          144,
+          189
+        ],
+        "edits": [
+          {
+            "offset": 1646484493,
+            "before": 110,
+            "after": 118
+          },
+          {
+            "offset": 1646501312,
+            "before": 241,
+            "after": 162
+          },
+          {
+            "offset": 1649340152,
+            "before": 96,
+            "after": 23
+          },
+          {
+            "offset": 1650423836,
+            "before": 197,
+            "after": 118
+          }
+        ],
+        "changedCells": 74023,
+        "options": [
+          {
+            "id": 29,
+            "row": 7,
+            "option": 1,
+            "frame": 20902634,
+            "block": 50246,
+            "dark": 50247,
+            "changedCells": 20876,
+            "controlAttempts": 2,
+            "edits": [
+              {
+                "offset": 1646484493,
+                "before": 110,
+                "after": 118
+              },
+              {
+                "offset": 1646501312,
+                "before": 241,
+                "after": 162
+              }
+            ]
+          },
+          {
+            "id": 144,
+            "row": 36,
+            "option": 0,
+            "frame": 20938886,
+            "block": 50333,
+            "dark": 50334,
+            "changedCells": 34014,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1649340152,
+                "before": 96,
+                "after": 23
+              }
+            ]
+          },
+          {
+            "id": 189,
+            "row": 47,
+            "option": 1,
+            "frame": 20952646,
+            "block": 50366,
+            "dark": 50367,
+            "changedCells": 19133,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1650423836,
+                "before": 197,
+                "after": 118
+              }
+            ]
+          }
+        ]
+      },
+      "isoSHA256": "0c996fb8a0414b1c1cbcd090d47beb7ca271ccc1172d3ae2bcb519c3f59abf00",
+      "library": {
+        "options": 224,
+        "rows": 56,
+        "changedCells": 3936689,
+        "controls": 94,
+        "resident": 4706074624
+      }
+    },
+    {
+      "generation": 5,
+      "packet": 3,
+      "seed": 1327688,
+      "rows": 56,
+      "localOptions": 224,
+      "proposalDomain": 1774080,
+      "uniqueProposals": 1000000,
+      "densePixels": 18432,
+      "gpuImproved": 313854,
+      "initialLoss": 15.58202385528035,
+      "bestExactLoss": 15.481140155883,
+      "bestGpuLoss": 15.481141090393066,
+      "bestProposalIndex": 396722,
+      "bestIds": [
+        86,
+        205,
+        219
+      ],
+      "cpuChecks": 128,
+      "maxScoreError": 0.0000016336921344617394,
+      "gpuMs": 6575.218541722279,
+      "wallMs": 6660.42025,
+      "fieldCacheBytes": 33030144,
+      "metalAllocated": 34029568,
+      "physFootprint": 147505848,
+      "verifiedLoss": 15.481140175313813,
+      "retinaRelativeL2": 1.2957366082672129e-8,
+      "accepted": true,
+      "selected": {
+        "ids": [
+          86,
+          205,
+          219
+        ],
+        "edits": [
+          {
+            "offset": 1790979168,
+            "before": 196,
+            "after": 223
+          },
+          {
+            "offset": 1791012360,
+            "before": 77,
+            "after": 34
+          },
+          {
+            "offset": 1794013766,
+            "before": 147,
+            "after": 8
+          },
+          {
+            "offset": 1794025758,
+            "before": 63,
+            "after": 61
+          },
+          {
+            "offset": 1794317776,
+            "before": 230,
+            "after": 113
+          }
+        ],
+        "changedCells": 90593,
+        "options": [
+          {
+            "id": 86,
+            "row": 21,
+            "option": 2,
+            "frame": 22737039,
+            "block": 54656,
+            "dark": 54657,
+            "changedCells": 20342,
+            "controlAttempts": 22,
+            "edits": [
+              {
+                "offset": 1790979168,
+                "before": 196,
+                "after": 223
+              },
+              {
+                "offset": 1791012360,
+                "before": 77,
+                "after": 34
+              }
+            ]
+          },
+          {
+            "id": 205,
+            "row": 51,
+            "option": 1,
+            "frame": 22775564,
+            "block": 54748,
+            "dark": 54749,
+            "changedCells": 34299,
+            "controlAttempts": 30,
+            "edits": [
+              {
+                "offset": 1794013766,
+                "before": 147,
+                "after": 8
+              },
+              {
+                "offset": 1794025758,
+                "before": 63,
+                "after": 61
+              }
+            ]
+          },
+          {
+            "id": 219,
+            "row": 54,
+            "option": 3,
+            "frame": 22779423,
+            "block": 54758,
+            "dark": 54759,
+            "changedCells": 35952,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1794317776,
+                "before": 230,
+                "after": 113
+              }
+            ]
+          }
+        ]
+      },
+      "isoSHA256": "bcb61eaa682eb8dafccecf192f35f3a27b1f633c44f4b46d81f42b3e993fd6fb",
+      "library": {
+        "options": 224,
+        "rows": 56,
+        "changedCells": 4078487,
+        "controls": 84,
+        "resident": 4706074624
+      }
+    },
+    {
+      "generation": 6,
+      "packet": 4,
+      "seed": 1393225,
+      "rows": 56,
+      "localOptions": 224,
+      "proposalDomain": 1774080,
+      "uniqueProposals": 1000000,
+      "densePixels": 18432,
+      "gpuImproved": 533019,
+      "initialLoss": 15.481140175313891,
+      "bestExactLoss": 15.355276372919525,
+      "bestGpuLoss": 15.355277061462402,
+      "bestProposalIndex": 291776,
+      "bestIds": [
+        48,
+        53,
+        65
+      ],
+      "cpuChecks": 128,
+      "maxScoreError": 0.000001598257325596819,
+      "gpuMs": 6615.0401249178685,
+      "wallMs": 6703.507292,
+      "fieldCacheBytes": 33030144,
+      "metalAllocated": 34029568,
+      "physFootprint": 147636920,
+      "verifiedLoss": 15.355276366400226,
+      "retinaRelativeL2": 1.2369439575734224e-8,
+      "accepted": true,
+      "selected": {
+        "ids": [
+          48,
+          53,
+          65
+        ],
+        "edits": [
+          {
+            "offset": 1699717063,
+            "before": 195,
+            "after": 103
+          },
+          {
+            "offset": 1699816658,
+            "before": 234,
+            "after": 204
+          },
+          {
+            "offset": 1700115015,
+            "before": 206,
+            "after": 167
+          }
+        ],
+        "changedCells": 50459,
+        "options": [
+          {
+            "id": 48,
+            "row": 12,
+            "option": 0,
+            "frame": 21578437,
+            "block": 51871,
+            "dark": 51872,
+            "changedCells": 24605,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1699717063,
+                "before": 195,
+                "after": 103
+              }
+            ]
+          },
+          {
+            "id": 53,
+            "row": 13,
+            "option": 1,
+            "frame": 21579702,
+            "block": 51874,
+            "dark": 51875,
+            "changedCells": 13888,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1699816658,
+                "before": 234,
+                "after": 204
+              }
+            ]
+          },
+          {
+            "id": 65,
+            "row": 16,
+            "option": 1,
+            "frame": 21583490,
+            "block": 51883,
+            "dark": 51884,
+            "changedCells": 11966,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1700115015,
+                "before": 206,
+                "after": 167
+              }
+            ]
+          }
+        ]
+      },
+      "isoSHA256": "1125de744ad1051057b329f989af64f66bd9b49dd3467df829987c08d7c67b2d",
+      "library": {
+        "options": 224,
+        "rows": 56,
+        "changedCells": 4114494,
+        "controls": 86,
+        "resident": 4706074624
+      }
+    },
+    {
+      "generation": 7,
+      "packet": 5,
+      "seed": 1458762,
+      "rows": 56,
+      "localOptions": 224,
+      "proposalDomain": 1774080,
+      "uniqueProposals": 1000000,
+      "densePixels": 18432,
+      "gpuImproved": 525132,
+      "initialLoss": 15.355276366400279,
+      "bestExactLoss": 15.226952191360654,
+      "bestGpuLoss": 15.226951599121094,
+      "bestProposalIndex": 485866,
+      "bestIds": [
+        18,
+        35,
+        66
+      ],
+      "cpuChecks": 128,
+      "maxScoreError": 0.0000014004783590593206,
+      "gpuMs": 6608.767416502815,
+      "wallMs": 6695.649542,
+      "fieldCacheBytes": 33030144,
+      "metalAllocated": 34029568,
+      "physFootprint": 147473080,
+      "verifiedLoss": 15.226952189169705,
+      "retinaRelativeL2": 1.308607045729016e-8,
+      "accepted": true,
+      "selected": {
+        "ids": [
+          18,
+          35,
+          66
+        ],
+        "edits": [
+          {
+            "offset": 1901074239,
+            "before": 50,
+            "after": 129
+          },
+          {
+            "offset": 1901106107,
+            "before": 143,
+            "after": 202
+          },
+          {
+            "offset": 1901486851,
+            "before": 84,
+            "after": 86
+          },
+          {
+            "offset": 1902311733,
+            "before": 180,
+            "after": 226
+          }
+        ],
+        "changedCells": 63286,
+        "options": [
+          {
+            "id": 18,
+            "row": 4,
+            "option": 2,
+            "frame": 24134729,
+            "block": 58016,
+            "dark": 58017,
+            "changedCells": 25139,
+            "controlAttempts": 2,
+            "edits": [
+              {
+                "offset": 1901074239,
+                "before": 50,
+                "after": 129
+              },
+              {
+                "offset": 1901106107,
+                "before": 143,
+                "after": 202
+              }
+            ]
+          },
+          {
+            "id": 35,
+            "row": 8,
+            "option": 3,
+            "frame": 24139969,
+            "block": 58028,
+            "dark": 58029,
+            "changedCells": 15724,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1901486851,
+                "before": 84,
+                "after": 86
+              }
+            ]
+          },
+          {
+            "id": 66,
+            "row": 16,
+            "option": 2,
+            "frame": 24150441,
+            "block": 58053,
+            "dark": 58054,
+            "changedCells": 22423,
+            "controlAttempts": 0,
+            "edits": [
+              {
+                "offset": 1902311733,
+                "before": 180,
+                "after": 226
+              }
+            ]
+          }
+        ]
+      },
+      "isoSHA256": "d4266376cfc1fcf6b3035222962bc6664ee8ebe0baa73cf6ed9a0cb5e9e0d514",
+      "library": {
+        "options": 224,
+        "rows": 56,
+        "changedCells": 3918758,
+        "controls": 76,
+        "resident": 4706074624
+      }
+    }
+  ],
+  "cleanup": true,
+  "caveat": "Numerical optical model only; raw per-option metadata remains on runner. Selected patch chain preserved in JSON. No full ISO retained."
+}

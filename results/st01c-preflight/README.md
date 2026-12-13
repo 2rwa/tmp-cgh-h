@@ -32,3 +32,6 @@ Run 49130625707 succeeded: loss 16.078480496882936 → 16.04705826902363, two ho
 
 ## P08-A/B
 Run 49133885447 succeeded, 1M distinct legal triplets, loss 16.04705826902368 -> 15.9381983136517; 4 byte patch, 58432 illuminated changes bit-exact, dense retinal L2 1.21113e-8, 6611.47ms GPU scoring; ISO deleted. See p08-library-m1.json. Six target native planner regression run 49134341824 passed 1344 custom option slots plus legacy 224; see p08-target-plan-oracle.json.
+
+## P08-C five-target cycle
+Run 49134653083 succeeded, G3–G7 all independently verified. 5M additional legal triplets, G7 loss 15.226952189169705 (initial 16.078480496882936). Accepted patches and per-generation SHA256 retained in p08-cycle-m1.json. Working ISO removed. Three optical edits per generation now limits improvement; next test variable-cardinality disjoint row optimization on one fixed library.
