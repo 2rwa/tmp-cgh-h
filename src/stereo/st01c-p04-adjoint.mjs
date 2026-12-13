@@ -55,7 +55,16 @@ export function legalFixture(m){
   return {row,block,index,xor,control:selected,controlAttempts:attempts,nextEntranceExact:true,changedCells:dw.reduce((a,b)=>a+(b!==0),0),dw};
  }
  const eligible=rows.map(r=>Array.from({length:F},(_,i)=>slot(r.f%B*F+i)).filter(s=>s.kind==='payload').map(s=>s.index));
- return {rows,base,points,w,candidate,eligible,area:g.pitch(R)*g.T};
+ // Reconstruct an already independently verified edit's illuminated wave, using
+ // exact recording delta and chronological replay only up to the observed frame.
+ function knownWave(c){
+  const row=c.row,r=rows[row],rec=records[r.block-base],d=recordingDelta([[c.index,c.xor]]),u=Uint8Array.from(rec,(v,i)=>v^d[i]);let p=state[r.block*B-base*B],a;
+  for(let f=r.block*B;f<=r.f;f++){const b=u.subarray(f%B*F,(f%B+1)*F);if(f===r.f)a=encodeFrame(p,b);else p=advance(p,b)}
+  const dw=new Float64Array(w.length);for(let i=0;i<NCHAN;i++)dw[row*NCHAN+i]=(a.x[i]+1)/2-w[row*NCHAN+i];
+  if(dw.reduce((a,b)=>a+(b!==0),0)!==c.changedCells)throw Error('known candidate waveform count mismatch');
+  return dw
+ }
+ return {rows,base,points,w,candidate,knownWave,eligible,area:g.pitch(R)*g.T};
 }
 function complex(n){return {re:new Float64Array(n),im:new Float64Array(n)}}
 function matrix(out,inV,phase){const c=new Float64Array(out.length*inV.length),s=new Float64Array(c.length);for(let i=0;i<out.length;i++)for(let j=0;j<inV.length;j++){const a=phase(out[i],inV[j]),k=i*inV.length+j;c[k]=Math.cos(a);s[k]=Math.sin(a)}return {c,s,n:inV.length,m:out.length}}
@@ -98,21 +107,23 @@ export function objective(m,op,baseline){
  const norm=targets.reduce((a,t)=>a+t.reduce((b,v)=>b+v*v,0),0),roi=m.targets.map(ps=>ps.map(p=>Uint8Array.from({length:M*M},(_,i)=>Math.hypot(xy[i%M]-p.x,xy[Math.floor(i/M)]-p.y)<=.15?1:0)));
  const bg=roi.map(rs=>Uint8Array.from({length:M*M},(_,i)=>rs.some(r=>r[i])?0:1)),wrong=m.targets.map((ps,e)=>Uint8Array.from({length:M*M},(_,i)=>bg[e][i]&&m.targets[1-e].some((p,j)=>j!==1&&Math.hypot(xy[i%M]-p.x,xy[Math.floor(i/M)]-p.y)<=.15)?1:0));
  const targetSum=targets.reduce((a,t)=>a+t.reduce((b,v)=>b+v,0),0),weights={image:1,background:.1,crosstalk:.1,balance:.05,efficiency:.05};
- function loss(v,grad=false){
-  const I=v.map(a=>intens(a,scale)),d=I.map(a=>new Float64Array(a.length));let image=0,background=0,crosstalk=0,efficiency=0,balance=0;
+ function lossI(I,weighted=null){
+  const d=I.map(a=>new Float64Array(a.length));let image=0,background=0,crosstalk=0,efficiency=0,balance=0;
   const E=[0,0],point=Array.from({length:6},()=>0);
-  for(let e=0;e<2;e++)for(let i=0;i<I[e].length;i++){const q=I[e][i],r=q-targets[e][i];image+=r*r/norm;background+=bg[e][i]*q/targetSum;crosstalk+=wrong[e][i]*q/targetSum;d[e][i]=2*r/norm+weights.background*bg[e][i]/targetSum+weights.crosstalk*wrong[e][i]/targetSum;for(let j=0;j<3;j++)if(roi[e][j][i]){point[e*3+j]+=q;E[e]+=q}}
+  for(let e=0;e<2;e++)for(let i=0;i<I[e].length;i++){const q=I[e][i],r=q-targets[e][i],a=weighted?weighted[e][i]:1;image+=a*r*r/norm;background+=a*bg[e][i]*q/targetSum;crosstalk+=a*wrong[e][i]*q/targetSum;d[e][i]=a*(2*r/norm+weights.background*bg[e][i]/targetSum+weights.crosstalk*wrong[e][i]/targetSum);for(let j=0;j<3;j++)if(roi[e][j][i]){point[e*3+j]+=a*q;E[e]+=a*q}}
   const b=(E[0]-E[1])/targetSum;balance+=b*b;
   const mean=point.reduce((a,b)=>a+b,0)/6;for(const q of point)balance+=((q-mean)/targetSum)**2;
   const shortage=Math.max(0,1-(E[0]+E[1])/targetSum);efficiency=shortage*shortage;
-  for(let e=0;e<2;e++)for(let i=0;i<I[e].length;i++)for(let j=0;j<3;j++)if(roi[e][j][i])d[e][i]+=weights.balance*(2*b*(e===0?1:-1)/targetSum+2*(point[e*3+j]-mean)/(targetSum*targetSum))-weights.efficiency*2*shortage/targetSum;
+  for(let e=0;e<2;e++)for(let i=0;i<I[e].length;i++)for(let j=0;j<3;j++)if(roi[e][j][i])d[e][i]+=(weighted?weighted[e][i]:1)*(weights.balance*(2*b*(e===0?1:-1)/targetSum+2*(point[e*3+j]-mean)/(targetSum*targetSum))-weights.efficiency*2*shortage/targetSum);
   const value=image+weights.background*background+weights.crosstalk*crosstalk+weights.balance*balance+weights.efficiency*efficiency;
   const parts={image,background,crosstalk,balance,efficiency,roiEnergy:E,pointEnergy:point};
-  if(!grad)return {value,parts,I};
+  return {value,parts,I,d}
+ }
+ function loss(v,grad=false){const I=v.map(a=>intens(a,scale)),a=lossI(I),{value,parts,d}=a;if(!grad)return {value,parts,I};
   const g=v.map((a,e)=>({re:Float64Array.from(a.re,(x,i)=>2*d[e][i]*x/scale),im:Float64Array.from(a.im,(x,i)=>2*d[e][i]*x/scale)}));
   return {value,parts,I,g}
  }
- return {loss,scale,targets,weights,targetSum}
+ return {loss,lossI,scale,targets,weights,targetSum,roi,bg,wrong}
 }
 function rank(a){const ix=a.map((_,i)=>i).sort((i,j)=>a[i]-a[j]),r=new Float64Array(a.length);for(let i=0;i<ix.length;){let j=i+1;while(j<ix.length&&a[ix[j]]===a[ix[i]])j++;for(let k=i;k<j;k++)r[ix[k]]=(i+j-1)/2;i=j}return r}
 function pearson(a,b){const ma=a.reduce((s,v)=>s+v,0)/a.length,mb=b.reduce((s,v)=>s+v,0)/b.length;let ab=0,aa=0,bb=0;for(let i=0;i<a.length;i++){const x=a[i]-ma,y=b[i]-mb;ab+=x*y;aa+=x*x;bb+=y*y}return aa&&bb?ab/Math.sqrt(aa*bb):null}
@@ -135,4 +146,30 @@ export function run(m,count=16,N=192,progress=()=>{}){
  const directChecks=[];for(const [name,w] of [['baseline',f.w],['best',bestWave]])for(let e=0;e<2;e++){const p=op.eyes[e].pupil(w),coords=[[.5,.5],[.75,.5],[.25,.5],[.5,.75],[.35,.3],[.65,.65]];let s=0,d=0;for(const [x,y] of coords){const ix=Math.floor(x*N),iy=Math.floor(y*N),i=iy*N+ix,[re,im]=op.eyes[e].direct(w,ix,iy);s+=(p.re[i]-re)**2+(p.im[i]-im)**2;d+=re*re+im*im}directChecks.push({name,eye:e,relativeL2:Math.sqrt(s/d)})}
  const metrics={model:'P04 two adjacent legal frame intervals, hard local illumination mask, full circular pupil and 96x96 retina; exact host/ECC/state-controlled candidate waveforms; local phase gridding approximate optics; not whole 5mm aperture or actual disc prefix',N,M:op.M,rows:f.rows,baseBlock:f.base,eligible:f.eligible.map(a=>a.length),candidateCount:rows.length,attempts:attempt,scale:obj.scale,weights:obj.weights,targetSum:obj.targetSum,initialLoss:initial.value,initialParts:initial.parts,best,bestLoss:best.loss,improvements:rows.filter(r=>r.actual<0).length,spearman:pearson(rank(rows.map(r=>r.linear)),rank(rows.map(r=>r.actual))),signAgreement:rows.filter(r=>Math.sign(r.linear)===Math.sign(r.actual)).length/rows.length,topK:top,topCapture,adjointCheck,finiteDiff,directChecks,controlUsed:rows.filter(r=>r.control).length,grid:op.eyes.map(e=>[e.fx,e.fy]),candidates:rows};
  return {metrics,images:{xy:op.xy,baseline:initial.I.map(a=>Array.from(a)),best:bestImage.map(a=>Array.from(a)),target:obj.targets.map(a=>Array.from(a))}}
+}
+
+export function compareScores(m,previous,N=192){
+ const f=legalFixture(m),op=opticalOperator(m,f,N),base=op.image(f.w),obj=objective(m,op,base),initial=obj.loss(base,true),I0=initial.I,derivative=obj.lossI(I0).d;
+ if(Math.abs(initial.value-previous.initialLoss)>1e-10)throw Error('baseline changed');
+ const mask=Array.from({length:2},(_,e)=>new Float64Array(op.M*op.M));
+ // Exact intensity on dense union of target and wrong-eye ROIs; each remaining
+ // 4x4 background block represented by one deterministic point weighted by count.
+ // No change to pupil samples; retained retinal points only. This pilot still
+ // computes the full image first; not a speed benchmark.
+ for(let e=0;e<2;e++)for(let y=0;y<op.M;y+=4)for(let x=0;x<op.M;x+=4){
+  const bg=[];for(let j=y;j<Math.min(y+4,op.M);j++)for(let i=x;i<Math.min(x+4,op.M);i++){const z=j*op.M+i;if(!obj.bg[e][z]||obj.wrong[e][z])mask[e][z]=1;else bg.push(z)}
+  if(bg.length)mask[e][bg[Math.floor(bg.length/2)]]=bg.length
+ }
+ const sampledBase=obj.lossI(I0,mask).value,rows=[];
+ for(const c of previous.candidates){
+  const dw=f.knownWave(c),d=op.image(dw),lin=base.map((v,e)=>Float64Array.from(v.re,(x,i)=>2*(x*d[e].re[i]+v.im[i]*d[e].im[i])/obj.scale)),q=d.map(v=>Float64Array.from(v.re,(x,i)=>(x*x+v.im[i]*v.im[i])/obj.scale));
+  const A=I0.map((v,e)=>Float64Array.from(v,(x,i)=>x+lin[e][i])),I=I0.map((v,e)=>Float64Array.from(v,(x,i)=>x+lin[e][i]+q[e][i]));
+  const actual=obj.lossI(I).value-initial.value,linear=derivative.reduce((a,v,e)=>a+dot(v,lin[e]),0);
+  if(Math.abs(actual-c.actual)>1e-10||Math.abs(linear-c.linear)>1e-10)throw Error('candidate replay mismatch');
+  const second=obj.lossI(A).value-initial.value+derivative.reduce((a,v,e)=>a+dot(v,q[e]),0);
+  const intensityAware=obj.lossI(I,mask).value-sampledBase;
+  rows.push({row:c.row,index:c.index,xor:c.xor,changedCells:c.changedCells,linear,second,intensityAware,actual});
+ }
+ const assess=key=>{const top=Math.min(4,rows.length),sorted=k=>rows.slice().sort((a,b)=>a[k]-b[k]),best=new Set(sorted('actual').slice(0,top));return {spearman:pearson(rank(rows.map(r=>r[key])),rank(rows.map(r=>r.actual))),signAgreement:rows.filter(r=>Math.sign(r[key])===Math.sign(r.actual)).length/rows.length,topK:top,topCapture:sorted(key).slice(0,top).filter(x=>best.has(x)).length,rmse:Math.sqrt(rows.reduce((a,r)=>a+(r[key]-r.actual)**2,0)/rows.length)}};
+ return {model:'P04 correction pilot, same 16 independently verified legal edits and full pupil. Exact discrete intensity, sparse retinal objective versus dense; no GPU timing, no holdout. Second score is second-order Taylor away from efficiency hinge, with exact hinge on linear-intensity path.',source:'p04-pilot16.json',sampledRetinaPixels:mask.map(a=>a.filter(x=>x>0).length),denseRetinaPixels:op.M*op.M,baseline:initial.value,sampledBase,scores:{linear:assess('linear'),second:assess('second'),intensityAware:assess('intensityAware')},rows};
 }
