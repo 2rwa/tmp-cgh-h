@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {join} from 'node:path';
+import {run} from './st01c-p04-adjoint.mjs';
+const out=process.argv[2]||'results/st01c-preflight/p04-local',count=Number(process.argv[3]||16),N=Number(process.argv[4]||192);
+if(!Number.isInteger(count)||count<2||!Number.isInteger(N)||N<32)throw Error('bad args');
+mkdirSync(out,{recursive:true});
+const start=performance.now(),r=run(JSON.parse(readFileSync('results/st01a/metrics.json','utf8')),count,N,x=>{if(x.completed%25===0||x.completed===count)console.log('P04_PROGRESS',JSON.stringify(x))});
+r.metrics.elapsedMs=performance.now()-start;
+writeFileSync(join(out,'metrics.json'),JSON.stringify(r.metrics,null,2)+'\n');writeFileSync(join(out,'images.json'),JSON.stringify(r.images)+'\n');
+console.log('P04_SUMMARY '+JSON.stringify({...r.metrics,candidates:undefined}));
