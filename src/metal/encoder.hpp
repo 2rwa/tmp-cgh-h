@@ -66,4 +66,34 @@ static inline Output encodeNative(Input p, DEV const Word *table){
  out.status=w.error|a.error|b.error;if(pos!=1488u||level!=w.l||p.d+out.sum!=w.d)out.status|=4u;
  return out;
 }
+static inline Output advanceNative(Input p, DEV const Word *table){
+ Output out={};
+ // Input domain: bounded DSV avoids signed integer overflow in Metal.
+ if(p.st<1||p.st>4||p.d< -1000000000||p.d>1000000000||(p.l!=1&&p.l!=-1)||p.tie>1||p.index==0xffffffffu){out.status=2;return out;}
+ const uint cat=syncCat(p.index),start=1376u+(p.st<=2?0u:16u)+cat,other=start+8u;
+ Path a=startPath(p,table[start],1),b=startPath(p,table[other],0);
+ // Each 12-bit lane contains an 11-bit codeword index and its parent path bit.
+ // Backtracking preserves full symbol history without copying 91 words per branch.
+
+ for(uint j=0;j<91u;j++){
+  uint q=(p.bytes[j>>2]>>(8u*(j&3u)))&255u,base=q*4u,ia,ib;
+  bool c=chooseA(a,b,p.tie);
+  if(q<=87u){Path w=c?a:b;ia=base+uint(w.st-1);ib=1024u+ia;a=b=w;}
+  else{
+   bool f=branch(a,table[base],table[base+3u]),h=branch(b,table[base],table[base+3u]);
+   if((f&&h)||((f||h)&&(c?f:h))){Path w=c?a:b;a=b=w;ia=base;ib=base+3u;}
+   else{ia=base+uint(a.st-1);ib=base+uint(b.st-1);}
+  }
+  a=addWord(a,table[ia]);b=addWord(b,table[ib]);
+ }
+ bool c=chooseA(a,b,p.tie);Path w=c?a:b;uint sw=w.primary?start:other;
+ if(w.d>63||w.d< -64){
+  uint alt=w.primary?other:start;Word old=table[sw],nw=table[alt];
+  int oldstart=p.d+p.l*old.ds,oldlevel=p.l*old.flip,newlevel=p.l*nw.flip,d=p.d+p.l*nw.ds+(w.d-oldstart)*oldlevel*newlevel;
+  if(magnitude(d)<magnitude(w.d)){w.d=d;w.l*=oldlevel*newlevel;sw=alt;}
+ }
+ out.st=w.st;out.d=w.d;out.l=w.l;out.tail=w.tail;out.index=p.index+1;out.sync=table[sw].bits;
+ out.status=w.error|a.error|b.error;out.sum=w.d-p.d;
+ return out;
+}
 #endif
