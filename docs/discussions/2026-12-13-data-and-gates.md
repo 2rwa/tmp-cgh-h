@@ -37,3 +37,6 @@ src/cgh10/{geometry,optics,ecc,projection,optimizer}, scripts/cgh10, tests/cgh10
 
 ## v0.2 追加ログ・ゲート（優先適用）
 [review v0.2](2026-12-13-cgh10-review-v02.md), [assumptions](assumptions.md)。各blockの占有率/窓/位相offset、source選択と直接slot順、target/prefix/conditional rank、保護prefix差分、完全入口state照合、同一frame内prefix差分、各DSV比較イベント分類と分母/同点数/同点率/経路差/first-second波形差/Sync調整、計装ON/OFF一致、3系列別の同exact評価と同wall timeを保存。光学manifestにAir-ref/Slab-ref、入射/出射基準面、n(λ), d, qベクトル、piston/tilt/warp/相関ジッタ、固定/再登録ROIを追加。prefix保護要求時は独立ECC差分と連続encoder wave/state完全一致。rank低下や同点率に普遍的閾値を仮定しない。基板モデルは解析極限と独立伝搬を照合。各閾値・計算予算は実験前に固定。
+
+## v0.3 追加ログ・ゲート（優先適用）
+[計算量解放・E0ゲート v0.3](2026-12-13-cgh10-compute-budget-v03.md)。N_record_changed（全block/開口）、support frames、L_diff/L_span/L_sync、再生frame数、未同期/右打切り、NRZI極性不一致、EDC不変、GPU窓延長、候補別勾配/CPU exact差、top-k recall、CPU採用判定、独立full replay、装置/RAM/VRAM/usable memory/API limits、FFT pad/scratch/peak、forward/adjoint/transfer/encoder throughput、Q1 budget ladder と Q2 固定/比例目標を保存。E0実測と数値照合が巨大化・GPU経路選択の優先gate。GPU近似スコアのみで採用不可。D06a prefix、D06b単一スポット、D06c 4画面主比較、D06d 16点補助。有限探索結果から符号制約の理論限界を断定しない。
