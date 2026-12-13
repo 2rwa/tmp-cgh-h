@@ -1,0 +1,295 @@
+{
+  "gpu": {
+    "ok": true,
+    "rows": 4,
+    "candidatesPerRow": 4096,
+    "pupilSamples": 12,
+    "frames": [
+      {
+        "row": 0,
+        "turn": -1258,
+        "centerChannel": 30133419671,
+        "frameIndex": 20250954,
+        "start": 30133419552,
+        "end": 30133421039,
+        "block": 48680,
+        "entrance": {
+          "st": 1,
+          "d": 0,
+          "l": 1,
+          "index": 20250954
+        },
+        "firstXY": [
+          -0.9358145313567123,
+          -0.36242054797081963
+        ],
+        "lastXY": [
+          -0.9344778978440254,
+          -0.16420937502762636
+        ],
+        "targetOneCells": 134
+      },
+      {
+        "row": 1,
+        "turn": -1257,
+        "centerChannel": 30135261086,
+        "frameIndex": 20252191,
+        "start": 30135260208,
+        "end": 30135261695,
+        "block": 48683,
+        "entrance": {
+          "st": 3,
+          "d": 25,
+          "l": -1,
+          "index": 20252191
+        },
+        "firstXY": [
+          -0.9361423085636265,
+          -0.4636279434219063
+        ],
+        "lastXY": [
+          -0.9342921758464635,
+          -0.2654197723986589
+        ],
+        "targetOneCells": 183
+      },
+      {
+        "row": 2,
+        "turn": -1256,
+        "centerChannel": 30137102534,
+        "frameIndex": 20253429,
+        "start": 30137102352,
+        "end": 30137103839,
+        "block": 48686,
+        "entrance": {
+          "st": 3,
+          "d": 25,
+          "l": -1,
+          "index": 20253429
+        },
+        "firstXY": [
+          -0.9344074904886271,
+          -0.37074397271093656
+        ],
+        "lastXY": [
+          -0.9330286664664562,
+          -0.1725308338366678
+        ],
+        "targetOneCells": 155
+      },
+      {
+        "row": 3,
+        "turn": -1255,
+        "centerChannel": 30138944018,
+        "frameIndex": 20254666,
+        "start": 30138943008,
+        "end": 30138944495,
+        "block": 48689,
+        "entrance": {
+          "st": 3,
+          "d": 25,
+          "l": -1,
+          "index": 20254666
+        },
+        "firstXY": [
+          -0.9348694777841463,
+          -0.4811861821036022
+        ],
+        "lastXY": [
+          -0.9329303318560068,
+          -0.28297924817420894
+        ],
+        "targetOneCells": 175
+      }
+    ],
+    "checkedFields": 1024,
+    "maxFieldError": 2.7676820116284695e-7,
+    "maxScoreError": 2.6785673834517354e-7,
+    "initialLoss": 0.6253936683756132,
+    "loss": 0.4487547822462296,
+    "relativeImprovement": 0.28244431477565546,
+    "independentQ": [
+      "963e",
+      "135a",
+      "3109",
+      "db4a"
+    ],
+    "jointQ": [
+      "0411",
+      "a11a",
+      "e6cd",
+      "55ec"
+    ],
+    "totalProposals": 557064,
+    "accepted": 5,
+    "history": [
+      {
+        "kind": "single",
+        "rows": [
+          0
+        ],
+        "n": 4097,
+        "loss": 0.5554718389713953,
+        "accepted": true
+      },
+      {
+        "kind": "single",
+        "rows": [
+          1
+        ],
+        "n": 4097,
+        "loss": 0.5351897052084644,
+        "accepted": true
+      },
+      {
+        "kind": "single",
+        "rows": [
+          2
+        ],
+        "n": 4097,
+        "loss": 0.5020800521229454,
+        "accepted": true
+      },
+      {
+        "kind": "single",
+        "rows": [
+          3
+        ],
+        "n": 4097,
+        "loss": 0.48515703362132495,
+        "accepted": true
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          0,
+          1
+        ],
+        "n": 65536,
+        "loss": 0.48515703362132495,
+        "accepted": false
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          1,
+          2
+        ],
+        "n": 65536,
+        "loss": 0.48515703362132495,
+        "accepted": false
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          2,
+          3
+        ],
+        "n": 65536,
+        "loss": 0.48515703362132495,
+        "accepted": false
+      },
+      {
+        "kind": "all",
+        "rows": [],
+        "n": 65536,
+        "loss": 0.48515703362132495,
+        "accepted": false
+      },
+      {
+        "kind": "single",
+        "rows": [
+          0
+        ],
+        "n": 4097,
+        "loss": 0.48515703362132495,
+        "accepted": false
+      },
+      {
+        "kind": "single",
+        "rows": [
+          1
+        ],
+        "n": 4097,
+        "loss": 0.4487547822462296,
+        "accepted": true
+      },
+      {
+        "kind": "single",
+        "rows": [
+          2
+        ],
+        "n": 4097,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      },
+      {
+        "kind": "single",
+        "rows": [
+          3
+        ],
+        "n": 4097,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          0,
+          1
+        ],
+        "n": 65536,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          1,
+          2
+        ],
+        "n": 65536,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      },
+      {
+        "kind": "pair",
+        "rows": [
+          2,
+          3
+        ],
+        "n": 65536,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      },
+      {
+        "kind": "all",
+        "rows": [],
+        "n": 65536,
+        "loss": 0.4487547822462296,
+        "accepted": false
+      }
+    ],
+    "timing": {
+      "fieldSubmitWaitMs": 13.300000011920929,
+      "fieldReadbackMs": 1,
+      "cpuFieldCheckMs": 38.5,
+      "scoreSubmitWaitMs": 17.19999998807907,
+      "scoreReadbackMs": 2.0999999046325684
+    },
+    "sizes": {
+      "mask": 3080192,
+      "kernel": 571392,
+      "field": 1572864,
+      "proposals": 1048576
+    },
+    "adapterInfo": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "device": "0x0000",
+      "description": "Apple M1",
+      "isFallbackAdapter": false
+    }
+  },
+  "buildMs": 376.69999998807907
+}

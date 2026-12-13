@@ -1,0 +1,120 @@
+{
+  "sourceCommit": "78b1b9ebc3ec2103b2377bba5fd9c52bc0949f3b",
+  "runnerRepo": "2rwa/d-br",
+  "runnerCommit": "d844cb628b1616c729cdc46099e1f19944d2b72f",
+  "runId": 49113383383,
+  "jobId": 151078062585,
+  "artifactId": 16675259099,
+  "runner": "mmini",
+  "browser": "Google Chrome 158.0.8127.108",
+  "results": [
+    {
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "0x0000",
+        "description": "Apple M1",
+        "isFallbackAdapter": false
+      },
+      "buildMs": 376.69999998807907,
+      "ok": true,
+      "rows": 4,
+      "candidatesPerRow": 4096,
+      "pupilSamples": 12,
+      "checkedFields": 1024,
+      "maxFieldError": 2.7676820116284695e-7,
+      "maxScoreError": 2.6785673834517354e-7,
+      "initialLoss": 0.6253936683756132,
+      "loss": 0.4487547822462296,
+      "relativeImprovement": 0.28244431477565546,
+      "independentQ": [
+        "963e",
+        "135a",
+        "3109",
+        "db4a"
+      ],
+      "jointQ": [
+        "0411",
+        "a11a",
+        "e6cd",
+        "55ec"
+      ],
+      "totalProposals": 557064,
+      "accepted": 5,
+      "timing": {
+        "fieldSubmitWaitMs": 13.300000011920929,
+        "fieldReadbackMs": 1,
+        "cpuFieldCheckMs": 38.5,
+        "scoreSubmitWaitMs": 17.19999998807907,
+        "scoreReadbackMs": 2.0999999046325684
+      },
+      "sizes": {
+        "mask": 3080192,
+        "kernel": 571392,
+        "field": 1572864,
+        "proposals": 1048576
+      },
+      "adapterInfo": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "0x0000",
+        "description": "Apple M1",
+        "isFallbackAdapter": false
+      }
+    },
+    {
+      "adapter": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "0x0000",
+        "description": "Apple M1",
+        "isFallbackAdapter": false
+      },
+      "buildMs": 4753.200000047684,
+      "ok": true,
+      "rows": 4,
+      "candidatesPerRow": 65536,
+      "pupilSamples": 12,
+      "checkedFields": 1024,
+      "maxFieldError": 3.4342680893528765e-7,
+      "maxScoreError": 1.6832043869818847e-7,
+      "initialLoss": 0.39251935830695756,
+      "loss": 0.26635415599630113,
+      "relativeImprovement": 0.3214241530783123,
+      "independentQ": [
+        "5793",
+        "d47f",
+        "4981",
+        "7246"
+      ],
+      "jointQ": [
+        "4707",
+        "783d",
+        "4e00",
+        "7246"
+      ],
+      "totalProposals": 1048592,
+      "accepted": 3,
+      "timing": {
+        "fieldSubmitWaitMs": 122,
+        "fieldReadbackMs": 7.900000035762787,
+        "cpuFieldCheckMs": 44,
+        "scoreSubmitWaitMs": 28.799999952316284,
+        "scoreReadbackMs": 1.600000023841858
+      },
+      "sizes": {
+        "mask": 49283072,
+        "kernel": 571392,
+        "field": 25165824,
+        "proposals": 1048592
+      },
+      "adapterInfo": {
+        "vendor": "apple",
+        "architecture": "metal-3",
+        "device": "0x0000",
+        "description": "Apple M1",
+        "isFallbackAdapter": false
+      }
+    }
+  ]
+}
