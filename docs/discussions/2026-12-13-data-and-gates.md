@@ -43,3 +43,6 @@ src/cgh10/{geometry,optics,ecc,projection,optimizer}, scripts/cgh10, tests/cgh10
 
 ## v0.4 追加ログ・ゲート
 [GPU探索アーキテクチャ v0.4](2026-12-13-cgh10-search-architecture-v04.md)。E0-08のsegment長、DSV bin、table/cache/transfer/build時間、exact state/wave一致、近似recall/fallback、O0〜O6別予算、候補attempted/unique/feasible/scored/exact/accepted、anneal current/best/温度/乱数/交換、population lineage、D08 conditional rankと光学性能、D09 ensemble定義/seed/nominal/holdout/Pareto、D07固定/比例目標、E6'外挿残差を保存。GPUは近似提案のみ。annealの一時状態はCPU exact評価した合法hostで事前受理規則に従い、best成果は改善時のみ更新。E0-08 exact modeは逐次参照完全一致、近似modeは事前recall gateとCPU fallback必須。
+
+## v0.4.1 実装補足
+[実装前補足仕様](2026-12-13-cgh10-implementation-notes-v041.md)。candidate edit_kind/base_version/host_edits/target/recording_diff_support/wave_diff_support/replay_status/gradient_version、DSV bin/branch/tie、P×K chain/batch/受理/交換、C_encoder/E_physical/cache keys/replay・forward counts、E0-09精度・判定余裕・fallbackを追加。1%場誤差gateは採用保証ではない。CPU exact採用を既定とし、証明済み誤差境界による同一決定保証がない場合はCPU参照へfallback。最良保存hostの独立再評価必須。数値条件は実行前に固定。
