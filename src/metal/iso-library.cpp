@@ -34,7 +34,7 @@ int main(int argc,char**argv){try{
   int j=-1;auto p=geo.point(lo,j);need(std::abs(p[1]-targetY)<.01,"tangential target");uint f=uint(lo/FRAME_T),dark=uint(r.last/BLOCK_T)+1;
   need(f>=4&&(uint64_t(f-4)*FRAME_T)>=r.first&&uint64_t(f+5)*FRAME_T-1<=r.last,"frame outside aperture");
   need(dark>(f+4)/FRAMES&&!visible(dark)&&uint64_t(dark+1)*BLOCK_T<=intervals[ix+1].first,"dark block");
-  if(row){need(lastDark<(f-4)/FRAMES,"overlapping legal supports");double dx=rows.back().x-p[0];need(dx>0.0006&&dx<0.0009,"not consecutive physical turns");}
+  if(row){need(lastDark<(f-4)/FRAMES,"overlapping legal supports");double dx=p[0]-rows.back().x;need(dx>0.0006&&dx<0.0009,"not consecutive physical turns");}
   lastDark=dark;rows.push_back({ix,f,dark,p[0],p[1]});
   std::cout<<"LIB_ROW {\"row\":"<<row<<",\"interval\":"<<ix<<",\"frame\":"<<f<<",\"dark\":"<<dark<<",\"x\":"<<p[0]<<",\"y\":"<<p[1]<<"}"<<std::endl;
  }
