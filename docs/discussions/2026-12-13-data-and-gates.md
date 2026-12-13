@@ -34,3 +34,6 @@ src/cgh10/{geometry,optics,ecc,projection,optimizer}, scripts/cgh10, tests/cgh10
 
 ## 変更・停止ルール
 議論はdocs/discussionsに日付付きで追記。実行前の基準・条件をcommitで固定し、事後変更は新実験ID。メモリ/時間予算超過・物理条件未確定・再現不能は fail/inconclusive を区別して記録。実機焼付・新規GPU実装・回帰実行はこの計画保存の範囲外。今回の提案（CGH-10名、パッチ寸法、閾値）は実測確定値ではない。
+
+## v0.2 追加ログ・ゲート（優先適用）
+[review v0.2](2026-12-13-cgh10-review-v02.md), [assumptions](assumptions.md)。各blockの占有率/窓/位相offset、source選択と直接slot順、target/prefix/conditional rank、保護prefix差分、完全入口state照合、同一frame内prefix差分、各DSV比較イベント分類と分母/同点数/同点率/経路差/first-second波形差/Sync調整、計装ON/OFF一致、3系列別の同exact評価と同wall timeを保存。光学manifestにAir-ref/Slab-ref、入射/出射基準面、n(λ), d, qベクトル、piston/tilt/warp/相関ジッタ、固定/再登録ROIを追加。prefix保護要求時は独立ECC差分と連続encoder wave/state完全一致。rank低下や同点率に普遍的閾値を仮定しない。基板モデルは解析極限と独立伝搬を照合。各閾値・計算予算は実験前に固定。
