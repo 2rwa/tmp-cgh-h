@@ -1,0 +1,163 @@
+{
+  "runId": 49127278358,
+  "sourceRepo": "2rwa/d-br",
+  "jobs": [
+    151121898260,
+    151121898567
+  ],
+  "receiver": {
+    "tag": "st01c-baseline-49124103002-49127278358-1",
+    "status": "disk-verified",
+    "path": "/home/runner/optical-disc-etching/archive/experiments/stereo-cgh/st01c-baseline-49124103002-49127278358-1",
+    "isoBytes": 4706074624,
+    "isoSHA256": "a3b6d4929f69c9cbb13dd3d56ba3f46746f0a5b24aaab86407d53b1d643f5068",
+    "files": 17,
+    "archiveBytes": 4742774719
+  },
+  "e350Before": {
+    "total": 983347249152,
+    "used": 76487753728,
+    "free": 856832671744
+  },
+  "e350After": {
+    "total": 983347249152,
+    "used": 81230635008,
+    "free": 852089790464
+  },
+  "m1Before": {
+    "total": 245107195904,
+    "used": 184635584512,
+    "free": 60471611392
+  },
+  "m1After": {
+    "total": 245107195904,
+    "used": 179804418048,
+    "free": 65302777856
+  },
+  "pruned": {
+    "removed": [
+      {
+        "path": "p07-baseline-49124103002-1/current.iso",
+        "bytes": 4706074624
+      },
+      {
+        "path": "p05-49122370990-1/fixture/inputs.bin",
+        "bytes": 7899136
+      },
+      {
+        "path": "p05-49122370990-1/fixture/expected.bin",
+        "bytes": 15516160
+      },
+      {
+        "path": "p05-49122370990-1/fixture/table.bin",
+        "bytes": 39424
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/inputs.bin",
+        "bytes": 29360128
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/table.bin",
+        "bytes": 39424
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/kernel64.bin",
+        "bytes": 1142784
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/target64.bin",
+        "bytes": 192
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/track64.bin",
+        "bytes": 768
+      },
+      {
+        "path": "p06-49123637206-1/65536-12/q.bin",
+        "bytes": 262144
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/inputs.bin",
+        "bytes": 1835008
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/table.bin",
+        "bytes": 39424
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/kernel64.bin",
+        "bytes": 3047424
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/target64.bin",
+        "bytes": 512
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/track64.bin",
+        "bytes": 2048
+      },
+      {
+        "path": "p06-49123637206-1/4096-32/q.bin",
+        "bytes": 16384
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/inputs.bin",
+        "bytes": 1835008
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/table.bin",
+        "bytes": 39424
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/kernel64.bin",
+        "bytes": 6094848
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/target64.bin",
+        "bytes": 1024
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/track64.bin",
+        "bytes": 4096
+      },
+      {
+        "path": "p06-49123637206-1/4096-64/q.bin",
+        "bytes": 16384
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/inputs.bin",
+        "bytes": 1835008
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/table.bin",
+        "bytes": 39424
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/kernel64.bin",
+        "bytes": 24379392
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/target64.bin",
+        "bytes": 4096
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/track64.bin",
+        "bytes": 16384
+      },
+      {
+        "path": "p06-49123637206-1/4096-256/q.bin",
+        "bytes": 16384
+      }
+    ],
+    "logicalBytes": 4799557056,
+    "archive": {
+      "tag": "st01c-baseline-49124103002-49127278358-1",
+      "status": "disk-verified",
+      "path": "/home/runner/optical-disc-etching/archive/experiments/stereo-cgh/st01c-baseline-49124103002-49127278358-1",
+      "isoBytes": 4706074624,
+      "isoSHA256": "a3b6d4929f69c9cbb13dd3d56ba3f46746f0a5b24aaab86407d53b1d643f5068",
+      "files": 17,
+      "archiveBytes": 4742774719
+    }
+  }
+}
