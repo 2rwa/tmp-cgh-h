@@ -1,0 +1,36 @@
+# CGH-10 データ・再現性・合否管理 v0.1
+
+2026-12-13 JST / 提案値。実験未実行。[検証計画](2026-12-13-cgh10-test-plan.md)
+
+## データ棚卸し
+存在確認済み: EFMPlus tables/frame encoder、スクランブル/EDC/ECC、局所螺旋、MT4 geometry、Q LUT 256/65536、過去summary、Actions archive、09F rank/09G optimizer、CAL-02実機パイロット/RAD-01仕様。既存結果を無条件に正しいとは扱わない。全CSV/ZIPの監査未実施。未確定: 統一全面アドレス、実物絶対登録、物理複素反射率/グルーブ/偏光、実ドライブ変調波形、パッチrank曲線、2D周波数応答、GPU throughput、532nmのCGH多重化。
+
+## 実験記録スキーマ（提案）
+JSON manifest: schema_version, experiment_id, status (planned/running/pass/fail/inconclusive), created_jst, code_commit, upstream_commit, input_hashes, rng_seed, geometry_model/version/params, r0/p/T/theta0/handedness/index convention, aperture/illumination/mask, LBA/PSN/block/frames, encoder version and complete boundary states, tie rule, media assumptions, wavelength/incident direction/polarization, finite-cell and propagation model, sampling/padding/halo, ROI/target definitions and hashes, objective weights and normalization, training/holdout/dense split, budget/time/device/compiler, preregistered gates, metrics, files and hashes, deviations, limitations, parent experiment/run id.
+
+個別成果物: host payload fragments（block indexと背景生成規則）、ECC/recording byte差分、チャネル波形（bitpacked可能）、正規モデル再生hash、ECC rank/基底・source mapping、候補/accepted edit trace、training/holdout/dense metrics、再生像・complex field、計算profile、感度データ。理想二値波形には non-burnable と明記。全面幾何は生成式とパラメータで保存し、配列を必須にしない。独立replayによって成果物が再生成できることを確認。GitHubには小さな集計・manifest・コード・参照値、巨大配列・ISO・画像はローカルHDD/Dropboxへ。保存先、bytes、SHA256、取得方法をmanifestへ。成果物が期限切れになるActions artifactだけを正本にしない。
+
+## 合否基準（暫定。各実験前に数値と定義を固定）
+| 項目 | 基準 |
+|---|---|
+| 整数アドレス | 境界/乱数/逆写像で完全一致（非一意の境界は候補を返す） |
+| 座標 | CPU参照残差≤0.1nm、GPU局所座標≤1nm |
+| 光学 | 独立有限セルRSとの相対複素場L2誤差≤1%（near-zero基準時の絶対許容値を別定義）、padding/halo収束 |
+| 随伴 | 複素内積一致・有限差分で照合、許容値は精度別に事前設定 |
+| EDC/ECC | 正規再構築・syndrome・独立照合全件合格 |
+| EFMPlus/NRZI | 連続再生一致100%、RLL/Sync例外監査、実ドライブ一致とは別 |
+| rank | rankと対象・source集合・固定条件を記録。必ずしもfull rankを合格要件にしない。到達可能差分を独立rebuildで確認 |
+| 単一スポット/焦点 | 位置誤差・FWHM・ROI power・背景/0次との比を定義し個別gate（相関だけを要求しない） |
+| 画像 | 独立dense相関≥.85を暫定目標、PSNR/ROI比も記録 |
+| 多重化 | 全画面margin>0に加え最小相関・効率・漏洩閾値を事前設定。09の低相関を見落とさない |
+| optimizer | 同一条件の既存法以上、複数seedでばらつき。改善の有無と計算コストを分離 |
+| 再現性 | seed≥3、独立holdout/dense、コード/入力/出力hash、実行条件と判定の再現 |
+| 物理 | 位置登録・コヒーレンス・反射モデルの独立確認、暗補正・飽和除外・反復・不確実性 |
+
+相関の定義、複素場の位相原点、PSNRのpeakとスケール、incident powerとreflected norm、ROI面積・サンプル重み、クロストークの分母を固定。既存CGH-01の合格閾値はその条件にのみ適用される。スポット/画像/多重化ごとに数値閾値を追加するまでは本番gate未確定。成功した単一条件だけを抽出しない。matched replay/exact evaluations と matched wall time は別実験。
+
+## 実装ディレクトリ案（まだ作成しない）
+src/cgh10/{geometry,optics,ecc,projection,optimizer}, scripts/cgh10, tests/cgh10, results/cgh10/{geometry,optical-reference,ecc-rank,optimization,benchmarks,sensitivity}, docs/experiments。既存repoのコードを使用する際はpinとライセンスを記録。回帰テスト実行前は chatgpt-workspace/docs/build-test-fix.md を読む。既存基準値は自動更新しない。
+
+## 変更・停止ルール
+議論はdocs/discussionsに日付付きで追記。実行前の基準・条件をcommitで固定し、事後変更は新実験ID。メモリ/時間予算超過・物理条件未確定・再現不能は fail/inconclusive を区別して記録。実機焼付・新規GPU実装・回帰実行はこの計画保存の範囲外。今回の提案（CGH-10名、パッチ寸法、閾値）は実測確定値ではない。
