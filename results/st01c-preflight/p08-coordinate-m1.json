@@ -1,0 +1,1146 @@
+{
+  "sourceCommit": "936d7cbecd7ec14e7b90ea3928d90527b52f260c",
+  "runnerCommit": "633863fb03fb9464440f325a36ca574fb26bb2b5",
+  "runId": 49141591073,
+  "jobId": 151167551182,
+  "runner": "mmini",
+  "localOutput": "/Users/runner/.local/state/stereo-cgh/p08-coordinate-49141591073-1",
+  "wallSeconds": 270,
+  "generation": 8,
+  "packet": 0,
+  "seed": 1524299,
+  "method": "variable-cardinality coordinate descent",
+  "rows": 56,
+  "localOptions": 224,
+  "evaluatedMoves": 11424,
+  "acceptedSteps": 50,
+  "selectedRows": 38,
+  "coordinateConverged": true,
+  "densePixels": 18432,
+  "initialLoss": 15.226952189169644,
+  "bestExactLoss": 14.920471463243237,
+  "bestIds": [
+    0,
+    17,
+    23,
+    29,
+    34,
+    51,
+    52,
+    58,
+    61,
+    66,
+    74,
+    78,
+    82,
+    98,
+    103,
+    113,
+    117,
+    120,
+    129,
+    133,
+    139,
+    147,
+    151,
+    155,
+    158,
+    161,
+    168,
+    174,
+    177,
+    183,
+    184,
+    191,
+    196,
+    202,
+    205,
+    208,
+    215,
+    218
+  ],
+  "cpuChecks": 1075,
+  "maxScoreError": 0.000002404514168219407,
+  "gpuMs": 36.19133337633684,
+  "wallMs": 90.325875,
+  "fieldCacheBytes": 66207744,
+  "metalAllocated": 67043328,
+  "physFootprint": 205980392,
+  "verifiedLoss": 14.92047142576658,
+  "verifiedParts": {
+    "image": 12.246508309300891,
+    "background": 26.014974232790873,
+    "crosstalk": 0.7032063035631413,
+    "balance": 0.04290125660576671,
+    "efficiency": 0,
+    "pointEnergy": [
+      14.111848804086991,
+      24.228123625506342,
+      10.07973508757417,
+      11.152160800096874,
+      17.085543612216544,
+      10.787279920800895
+    ],
+    "roiEnergy": [
+      48.4197075171675,
+      39.02498433311432
+    ]
+  },
+  "retinaRelativeL2": 1.5789734898914862e-8,
+  "accepted": true,
+  "selected": {
+    "ids": [
+      0,
+      17,
+      23,
+      29,
+      34,
+      51,
+      52,
+      58,
+      61,
+      66,
+      74,
+      78,
+      82,
+      98,
+      103,
+      113,
+      117,
+      120,
+      129,
+      133,
+      139,
+      147,
+      151,
+      155,
+      158,
+      161,
+      168,
+      174,
+      177,
+      183,
+      184,
+      191,
+      196,
+      202,
+      205,
+      208,
+      215,
+      218
+    ],
+    "edits": [
+      {
+        "offset": 1592520676,
+        "before": 177,
+        "after": 242
+      },
+      {
+        "offset": 1592910500,
+        "before": 225,
+        "after": 89
+      },
+      {
+        "offset": 1592946558,
+        "before": 163,
+        "after": 82
+      },
+      {
+        "offset": 1593008343,
+        "before": 122,
+        "after": 110
+      },
+      {
+        "offset": 1593041047,
+        "before": 97,
+        "after": 90
+      },
+      {
+        "offset": 1593202800,
+        "before": 230,
+        "after": 164
+      },
+      {
+        "offset": 1593300506,
+        "before": 17,
+        "after": 231
+      },
+      {
+        "offset": 1593690521,
+        "before": 137,
+        "after": 228
+      },
+      {
+        "offset": 1593787356,
+        "before": 112,
+        "after": 64
+      },
+      {
+        "offset": 1593807274,
+        "before": 162,
+        "after": 224
+      },
+      {
+        "offset": 1593885169,
+        "before": 7,
+        "after": 29
+      },
+      {
+        "offset": 1593914933,
+        "before": 104,
+        "after": 35
+      },
+      {
+        "offset": 1593982533,
+        "before": 132,
+        "after": 120
+      },
+      {
+        "offset": 1594080126,
+        "before": 31,
+        "after": 93
+      },
+      {
+        "offset": 1594275031,
+        "before": 174,
+        "after": 47
+      },
+      {
+        "offset": 1594372419,
+        "before": 106,
+        "after": 169
+      },
+      {
+        "offset": 1594470012,
+        "before": 244,
+        "after": 255
+      },
+      {
+        "offset": 1594859769,
+        "before": 202,
+        "after": 46
+      },
+      {
+        "offset": 1594957610,
+        "before": 197,
+        "after": 124
+      },
+      {
+        "offset": 1595249496,
+        "before": 66,
+        "after": 85
+      },
+      {
+        "offset": 1595304238,
+        "before": 114,
+        "after": 179
+      },
+      {
+        "offset": 1595346997,
+        "before": 203,
+        "after": 69
+      },
+      {
+        "offset": 1595444225,
+        "before": 153,
+        "after": 102
+      },
+      {
+        "offset": 1595473969,
+        "before": 52,
+        "after": 84
+      },
+      {
+        "offset": 1595639509,
+        "before": 65,
+        "after": 84
+      },
+      {
+        "offset": 1595736955,
+        "before": 4,
+        "after": 92
+      },
+      {
+        "offset": 1595834830,
+        "before": 112,
+        "after": 30
+      },
+      {
+        "offset": 1596029812,
+        "before": 28,
+        "after": 74
+      },
+      {
+        "offset": 1596127298,
+        "before": 224,
+        "after": 32
+      },
+      {
+        "offset": 1596138014,
+        "before": 177,
+        "after": 188
+      },
+      {
+        "offset": 1596224777,
+        "before": 205,
+        "after": 172
+      },
+      {
+        "offset": 1596322008,
+        "before": 30,
+        "after": 9
+      },
+      {
+        "offset": 1596331576,
+        "before": 104,
+        "after": 251
+      },
+      {
+        "offset": 1596419449,
+        "before": 192,
+        "after": 124
+      },
+      {
+        "offset": 1596441095,
+        "before": 159,
+        "after": 208
+      },
+      {
+        "offset": 1596614248,
+        "before": 23,
+        "after": 100
+      },
+      {
+        "offset": 1596647595,
+        "before": 147,
+        "after": 184
+      },
+      {
+        "offset": 1596712152,
+        "before": 174,
+        "after": 175
+      },
+      {
+        "offset": 1596809352,
+        "before": 40,
+        "after": 238
+      },
+      {
+        "offset": 1596907392,
+        "before": 76,
+        "after": 48
+      },
+      {
+        "offset": 1597004136,
+        "before": 151,
+        "after": 192
+      },
+      {
+        "offset": 1597036893,
+        "before": 255,
+        "after": 252
+      },
+      {
+        "offset": 1597102265,
+        "before": 163,
+        "after": 173
+      },
+      {
+        "offset": 1597125225,
+        "before": 93,
+        "after": 15
+      },
+      {
+        "offset": 1597296709,
+        "before": 127,
+        "after": 213
+      },
+      {
+        "offset": 1597328544,
+        "before": 24,
+        "after": 229
+      },
+      {
+        "offset": 1597394702,
+        "before": 135,
+        "after": 58
+      },
+      {
+        "offset": 1597492034,
+        "before": 109,
+        "after": 98
+      },
+      {
+        "offset": 1597522664,
+        "before": 167,
+        "after": 130
+      },
+      {
+        "offset": 1597589400,
+        "before": 44,
+        "after": 226
+      },
+      {
+        "offset": 1597687505,
+        "before": 82,
+        "after": 126
+      },
+      {
+        "offset": 1597715967,
+        "before": 169,
+        "after": 216
+      },
+      {
+        "offset": 1597784745,
+        "before": 200,
+        "after": 180
+      },
+      {
+        "offset": 1597821157,
+        "before": 150,
+        "after": 168
+      }
+    ],
+    "changedCells": 641998,
+    "options": [
+      {
+        "id": 0,
+        "row": 0,
+        "option": 0,
+        "frame": 20217545,
+        "block": 48599,
+        "dark": 48600,
+        "changedCells": 12340,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1592520676,
+            "before": 177,
+            "after": 242
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "row": 4,
+        "option": 1,
+        "frame": 20222496,
+        "block": 48611,
+        "dark": 48612,
+        "changedCells": 33801,
+        "controlAttempts": 4,
+        "edits": [
+          {
+            "offset": 1592910500,
+            "before": 225,
+            "after": 89
+          },
+          {
+            "offset": 1592946558,
+            "before": 163,
+            "after": 82
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "row": 5,
+        "option": 3,
+        "frame": 20223738,
+        "block": 48614,
+        "dark": 48615,
+        "changedCells": 6060,
+        "controlAttempts": 14,
+        "edits": [
+          {
+            "offset": 1593008343,
+            "before": 122,
+            "after": 110
+          },
+          {
+            "offset": 1593041047,
+            "before": 97,
+            "after": 90
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "row": 7,
+        "option": 1,
+        "frame": 20226207,
+        "block": 48620,
+        "dark": 48621,
+        "changedCells": 11476,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1593202800,
+            "before": 230,
+            "after": 164
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "row": 8,
+        "option": 2,
+        "frame": 20227446,
+        "block": 48623,
+        "dark": 48624,
+        "changedCells": 19806,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1593300506,
+            "before": 17,
+            "after": 231
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "row": 12,
+        "option": 3,
+        "frame": 20232398,
+        "block": 48635,
+        "dark": 48636,
+        "changedCells": 2266,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1593690521,
+            "before": 137,
+            "after": 228
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "row": 13,
+        "option": 0,
+        "frame": 20233627,
+        "block": 48638,
+        "dark": 48639,
+        "changedCells": 19828,
+        "controlAttempts": 17,
+        "edits": [
+          {
+            "offset": 1593787356,
+            "before": 112,
+            "after": 64
+          },
+          {
+            "offset": 1593807274,
+            "before": 162,
+            "after": 224
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "row": 14,
+        "option": 2,
+        "frame": 20234869,
+        "block": 48641,
+        "dark": 48642,
+        "changedCells": 27956,
+        "controlAttempts": 31,
+        "edits": [
+          {
+            "offset": 1593885169,
+            "before": 7,
+            "after": 29
+          },
+          {
+            "offset": 1593914933,
+            "before": 104,
+            "after": 35
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "row": 15,
+        "option": 1,
+        "frame": 20236104,
+        "block": 48644,
+        "dark": 48645,
+        "changedCells": 8512,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1593982533,
+            "before": 132,
+            "after": 120
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "row": 16,
+        "option": 2,
+        "frame": 20237344,
+        "block": 48647,
+        "dark": 48648,
+        "changedCells": 2860,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594080126,
+            "before": 31,
+            "after": 93
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "row": 18,
+        "option": 2,
+        "frame": 20239818,
+        "block": 48653,
+        "dark": 48654,
+        "changedCells": 2870,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594275031,
+            "before": 174,
+            "after": 47
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "row": 19,
+        "option": 2,
+        "frame": 20241055,
+        "block": 48656,
+        "dark": 48657,
+        "changedCells": 17664,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594372419,
+            "before": 106,
+            "after": 169
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "row": 20,
+        "option": 2,
+        "frame": 20242293,
+        "block": 48659,
+        "dark": 48660,
+        "changedCells": 24643,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594470012,
+            "before": 244,
+            "after": 255
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "row": 24,
+        "option": 2,
+        "frame": 20247242,
+        "block": 48671,
+        "dark": 48672,
+        "changedCells": 5922,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594859769,
+            "before": 202,
+            "after": 46
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "row": 25,
+        "option": 3,
+        "frame": 20248483,
+        "block": 48674,
+        "dark": 48675,
+        "changedCells": 7730,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1594957610,
+            "before": 197,
+            "after": 124
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "row": 28,
+        "option": 1,
+        "frame": 20252190,
+        "block": 48683,
+        "dark": 48684,
+        "changedCells": 5727,
+        "controlAttempts": 21,
+        "edits": [
+          {
+            "offset": 1595249496,
+            "before": 66,
+            "after": 85
+          },
+          {
+            "offset": 1595304238,
+            "before": 114,
+            "after": 179
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "row": 29,
+        "option": 1,
+        "frame": 20253428,
+        "block": 48686,
+        "dark": 48687,
+        "changedCells": 2004,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1595346997,
+            "before": 203,
+            "after": 69
+          }
+        ]
+      },
+      {
+        "id": 120,
+        "row": 30,
+        "option": 0,
+        "frame": 20254662,
+        "block": 48689,
+        "dark": 48690,
+        "changedCells": 22157,
+        "controlAttempts": 11,
+        "edits": [
+          {
+            "offset": 1595444225,
+            "before": 153,
+            "after": 102
+          },
+          {
+            "offset": 1595473969,
+            "before": 52,
+            "after": 84
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "row": 32,
+        "option": 1,
+        "frame": 20257140,
+        "block": 48695,
+        "dark": 48696,
+        "changedCells": 18169,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1595639509,
+            "before": 65,
+            "after": 84
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "row": 33,
+        "option": 1,
+        "frame": 20258378,
+        "block": 48698,
+        "dark": 48699,
+        "changedCells": 4506,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1595736955,
+            "before": 4,
+            "after": 92
+          }
+        ]
+      },
+      {
+        "id": 139,
+        "row": 34,
+        "option": 3,
+        "frame": 20259621,
+        "block": 48701,
+        "dark": 48702,
+        "changedCells": 922,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1595834830,
+            "before": 112,
+            "after": 30
+          }
+        ]
+      },
+      {
+        "id": 147,
+        "row": 36,
+        "option": 3,
+        "frame": 20262096,
+        "block": 48706,
+        "dark": 48707,
+        "changedCells": 35271,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1596029812,
+            "before": 28,
+            "after": 74
+          }
+        ]
+      },
+      {
+        "id": 151,
+        "row": 37,
+        "option": 3,
+        "frame": 20263334,
+        "block": 48709,
+        "dark": 48710,
+        "changedCells": 34487,
+        "controlAttempts": 25,
+        "edits": [
+          {
+            "offset": 1596127298,
+            "before": 224,
+            "after": 32
+          },
+          {
+            "offset": 1596138014,
+            "before": 177,
+            "after": 188
+          }
+        ]
+      },
+      {
+        "id": 155,
+        "row": 38,
+        "option": 3,
+        "frame": 20264571,
+        "block": 48712,
+        "dark": 48713,
+        "changedCells": 24041,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1596224777,
+            "before": 205,
+            "after": 172
+          }
+        ]
+      },
+      {
+        "id": 158,
+        "row": 39,
+        "option": 2,
+        "frame": 20265806,
+        "block": 48715,
+        "dark": 48716,
+        "changedCells": 32519,
+        "controlAttempts": 16,
+        "edits": [
+          {
+            "offset": 1596322008,
+            "before": 30,
+            "after": 9
+          },
+          {
+            "offset": 1596331576,
+            "before": 104,
+            "after": 251
+          }
+        ]
+      },
+      {
+        "id": 161,
+        "row": 40,
+        "option": 1,
+        "frame": 20267042,
+        "block": 48718,
+        "dark": 48719,
+        "changedCells": 26763,
+        "controlAttempts": 19,
+        "edits": [
+          {
+            "offset": 1596419449,
+            "before": 192,
+            "after": 124
+          },
+          {
+            "offset": 1596441095,
+            "before": 159,
+            "after": 208
+          }
+        ]
+      },
+      {
+        "id": 168,
+        "row": 42,
+        "option": 0,
+        "frame": 20269515,
+        "block": 48724,
+        "dark": 48725,
+        "changedCells": 25944,
+        "controlAttempts": 25,
+        "edits": [
+          {
+            "offset": 1596614248,
+            "before": 23,
+            "after": 100
+          },
+          {
+            "offset": 1596647595,
+            "before": 147,
+            "after": 184
+          }
+        ]
+      },
+      {
+        "id": 174,
+        "row": 43,
+        "option": 2,
+        "frame": 20270758,
+        "block": 48727,
+        "dark": 48728,
+        "changedCells": 12362,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1596712152,
+            "before": 174,
+            "after": 175
+          }
+        ]
+      },
+      {
+        "id": 177,
+        "row": 44,
+        "option": 1,
+        "frame": 20271993,
+        "block": 48730,
+        "dark": 48731,
+        "changedCells": 37025,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1596809352,
+            "before": 40,
+            "after": 238
+          }
+        ]
+      },
+      {
+        "id": 183,
+        "row": 45,
+        "option": 3,
+        "frame": 20273236,
+        "block": 48733,
+        "dark": 48734,
+        "changedCells": 26487,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1596907392,
+            "before": 76,
+            "after": 48
+          }
+        ]
+      },
+      {
+        "id": 184,
+        "row": 46,
+        "option": 0,
+        "frame": 20274466,
+        "block": 48736,
+        "dark": 48737,
+        "changedCells": 3014,
+        "controlAttempts": 15,
+        "edits": [
+          {
+            "offset": 1597004136,
+            "before": 151,
+            "after": 192
+          },
+          {
+            "offset": 1597036893,
+            "before": 255,
+            "after": 252
+          }
+        ]
+      },
+      {
+        "id": 191,
+        "row": 47,
+        "option": 3,
+        "frame": 20275712,
+        "block": 48739,
+        "dark": 48740,
+        "changedCells": 24924,
+        "controlAttempts": 24,
+        "edits": [
+          {
+            "offset": 1597102265,
+            "before": 163,
+            "after": 173
+          },
+          {
+            "offset": 1597125225,
+            "before": 93,
+            "after": 15
+          }
+        ]
+      },
+      {
+        "id": 196,
+        "row": 49,
+        "option": 0,
+        "frame": 20278180,
+        "block": 48745,
+        "dark": 48746,
+        "changedCells": 1878,
+        "controlAttempts": 2,
+        "edits": [
+          {
+            "offset": 1597296709,
+            "before": 127,
+            "after": 213
+          },
+          {
+            "offset": 1597328544,
+            "before": 24,
+            "after": 229
+          }
+        ]
+      },
+      {
+        "id": 202,
+        "row": 50,
+        "option": 2,
+        "frame": 20279423,
+        "block": 48748,
+        "dark": 48749,
+        "changedCells": 2394,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1597394702,
+            "before": 135,
+            "after": 58
+          }
+        ]
+      },
+      {
+        "id": 205,
+        "row": 51,
+        "option": 1,
+        "frame": 20280659,
+        "block": 48751,
+        "dark": 48752,
+        "changedCells": 35299,
+        "controlAttempts": 26,
+        "edits": [
+          {
+            "offset": 1597492034,
+            "before": 109,
+            "after": 98
+          },
+          {
+            "offset": 1597522664,
+            "before": 167,
+            "after": 130
+          }
+        ]
+      },
+      {
+        "id": 208,
+        "row": 52,
+        "option": 0,
+        "frame": 20281894,
+        "block": 48754,
+        "dark": 48755,
+        "changedCells": 25568,
+        "controlAttempts": 0,
+        "edits": [
+          {
+            "offset": 1597589400,
+            "before": 44,
+            "after": 226
+          }
+        ]
+      },
+      {
+        "id": 215,
+        "row": 53,
+        "option": 3,
+        "frame": 20283140,
+        "block": 48757,
+        "dark": 48758,
+        "changedCells": 2348,
+        "controlAttempts": 30,
+        "edits": [
+          {
+            "offset": 1597687505,
+            "before": 82,
+            "after": 126
+          },
+          {
+            "offset": 1597715967,
+            "before": 169,
+            "after": 216
+          }
+        ]
+      },
+      {
+        "id": 218,
+        "row": 54,
+        "option": 2,
+        "frame": 20284376,
+        "block": 48760,
+        "dark": 48761,
+        "changedCells": 34455,
+        "controlAttempts": 25,
+        "edits": [
+          {
+            "offset": 1597784745,
+            "before": 200,
+            "after": 180
+          },
+          {
+            "offset": 1597821157,
+            "before": 150,
+            "after": 168
+          }
+        ]
+      }
+    ]
+  },
+  "isoSHA256": "ee83e06db60c500846f9a8392f95a2d2b96d821e18791a78f3d728226d7b897c",
+  "sha256": {
+    "selected-edits.bin": "6f5ea8f44248c510d9a28c1577656017a2bcbac20b880b3f9f87ad7804a60b52",
+    "library.json": "df49114e259af830fd4ddb2b6735534f60c9bf3833043fbd2b0e844fa3460a89",
+    "coordinate-trace.jsonl": "da6a2856dffcf7dc86dc6a8c8225c1c410a1ae138967b735840c8632b7b600df",
+    "verified/checkpoints.bin": "52083d4217bbfd5965e1956c98453509397719b7b74530986b109eebf52d09c1",
+    "verified/aperture-wave.bin": "9188845a2e890a12f4fc5d5fe631599404d889c8efe592b6f58d0ff05319a198",
+    "verified/pupil64.bin": "c54d1b17785928819daf4ec5f67a986c772d68640492f744f3d268b8b8e99b1c",
+    "verified/retina64.bin": "17b7c497c7f29edf5d2355285548f69ee5c0a0c80bc0bb1d07f17378889665fc"
+  },
+  "cleanup": true,
+  "caveat": "Original fixed intensity objective; local coordinate convergence only. Retinal image model, not observed physical image."
+}

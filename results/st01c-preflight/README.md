@@ -35,3 +35,6 @@ Run 49133885447 succeeded, 1M distinct legal triplets, loss 16.04705826902368 ->
 
 ## P08-C five-target cycle
 Run 49134653083 succeeded, G3–G7 all independently verified. 5M additional legal triplets, G7 loss 15.226952189169705 (initial 16.078480496882936). Accepted patches and per-generation SHA256 retained in p08-cycle-m1.json. Working ISO removed. Three optical edits per generation now limits improvement; next test variable-cardinality disjoint row optimization on one fixed library.
+
+## P08-D G8
+Run 49141591073 passed: 11424 evaluated moves, 50 accepted operations, 38 selected rows, 54 host bytes, 641998 changed aperture cells bit-exact, loss 15.226952189169705 -> 14.92047142576658. GPU 36.19ms, score wall 90.33ms. G0–G8 fixed-scale diagnostics show ROI fractions L4.5853% ->4.9011%, R3.5942% ->3.8194%; background reduction dominates. Next compare a focus-sensitive objective against the original on identical legal candidates, with independent full replay. See p08-coordinate-m1.json and p08-image-diagnostics.json.
